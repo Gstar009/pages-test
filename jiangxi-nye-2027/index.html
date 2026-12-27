@@ -1,0 +1,1737 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>2026–2027 江西跨年 4天3晚完全攻略｜南昌·葛仙村·庐山</title>
+  <style>
+    :root {
+      --bg: #f6f8fb;
+      --surface: #ffffff;
+      --surface-soft: #f1f5f9;
+      --ink: #0f172a;
+      --ink-muted: #475569;
+      --ink-light: #64748b;
+      --border: #e2e8f0;
+      --primary: #1d4ed8;
+      --primary-soft: #eff6ff;
+      --gold: #d97706;
+      --gold-soft: #fffbeb;
+      --crimson: #dc2626;
+      --crimson-soft: #fef2f2;
+      --emerald: #059669;
+      --emerald-soft: #ecfdf5;
+      --purple: #7c3aed;
+      --purple-soft: #f5f3ff;
+      --radius: 16px;
+      --shadow: 0 6px 24px rgba(15, 23, 42, 0.06);
+      --shadow-hover: 0 12px 32px rgba(15, 23, 42, 0.11);
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", "Segoe UI", Roboto, sans-serif;
+      background: var(--bg);
+      color: var(--ink);
+      line-height: 1.65;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    a { color: var(--primary); text-decoration: none; }
+    a:hover { text-decoration: underline; }
+
+    /* Hero */
+    .hero {
+      background: radial-gradient(circle at 18% 20%, rgba(245, 158, 11, 0.28), transparent 40%),
+                  radial-gradient(circle at 82% 25%, rgba(56, 189, 248, 0.25), transparent 45%),
+                  linear-gradient(135deg, #0b132b 0%, #1c2541 52%, #1e3a5f 100%);
+      color: #fff;
+      padding: 44px 20px 38px;
+      position: relative;
+      overflow: hidden;
+    }
+    .hero-inner {
+      max-width: 1120px;
+      margin: 0 auto;
+      position: relative;
+      z-index: 2;
+    }
+    .hero-badges {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-bottom: 14px;
+    }
+    .hero-badge {
+      font-size: 12px;
+      font-weight: 600;
+      padding: 4px 12px;
+      border-radius: 999px;
+      background: rgba(255,255,255,0.14);
+      border: 1px solid rgba(255,255,255,0.22);
+      backdrop-filter: blur(8px);
+      color: #f8fafc;
+    }
+    .hero-badge.gold {
+      background: rgba(245, 158, 11, 0.22);
+      border-color: rgba(251, 191, 36, 0.45);
+      color: #fde68a;
+    }
+    .hero h1 {
+      font-size: clamp(26px, 4.2vw, 40px);
+      font-weight: 800;
+      letter-spacing: -0.02em;
+      line-height: 1.22;
+      margin-bottom: 10px;
+    }
+    .hero-sub {
+      color: #cbd5e1;
+      font-size: 15px;
+      max-width: 780px;
+      margin-bottom: 24px;
+    }
+
+    /* Locked Train Strip */
+    .train-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 12px;
+      margin-bottom: 18px;
+    }
+    .train-card {
+      background: rgba(255, 255, 255, 0.1);
+      border: 1px solid rgba(255, 255, 255, 0.18);
+      backdrop-filter: blur(10px);
+      border-radius: 14px;
+      padding: 13px 15px;
+    }
+    .train-date {
+      font-size: 12px;
+      color: #fde68a;
+      font-weight: 700;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-bottom: 4px;
+    }
+    .train-route {
+      font-size: 16px;
+      font-weight: 700;
+      color: #fff;
+    }
+    .train-note {
+      font-size: 12px;
+      color: #cbd5e1;
+      margin-top: 3px;
+    }
+
+    /* Weather strip */
+    .weather-strip {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      font-size: 13px;
+      color: #e2e8f0;
+    }
+    .weather-pill {
+      background: rgba(15, 23, 42, 0.42);
+      border: 1px solid rgba(255,255,255,0.14);
+      padding: 6px 12px;
+      border-radius: 10px;
+    }
+
+    /* Sticky Nav */
+    .nav-wrap {
+      position: sticky;
+      top: 0;
+      z-index: 50;
+      background: rgba(255,255,255,0.92);
+      backdrop-filter: blur(12px);
+      border-bottom: 1px solid var(--border);
+    }
+    .nav-inner {
+      max-width: 1120px;
+      margin: 0 auto;
+      padding: 10px 16px;
+      display: flex;
+      gap: 8px;
+      overflow-x: auto;
+      scrollbar-width: none;
+    }
+    .nav-inner::-webkit-scrollbar { display: none; }
+    .nav-link {
+      flex: 0 0 auto;
+      font-size: 13.5px;
+      font-weight: 600;
+      color: var(--ink-muted);
+      padding: 7px 14px;
+      border-radius: 999px;
+      background: var(--surface-soft);
+      transition: all 0.18s ease;
+      text-decoration: none !important;
+    }
+    .nav-link:hover, .nav-link.active {
+      background: var(--ink);
+      color: #fff;
+    }
+
+    /* Main Layout */
+    .container {
+      max-width: 1120px;
+      margin: 0 auto;
+      padding: 28px 18px 64px;
+    }
+    section {
+      margin-bottom: 42px;
+      scroll-margin-top: 68px;
+    }
+    .section-head {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: flex-end;
+      gap: 12px;
+      margin-bottom: 18px;
+    }
+    .section-title {
+      font-size: 22px;
+      font-weight: 800;
+      letter-spacing: -0.01em;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+    .section-desc {
+      font-size: 13.5px;
+      color: var(--ink-light);
+    }
+
+    /* Alert / Highlight boxes */
+    .callout-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 14px;
+    }
+    .callout {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-left: 4px solid var(--primary);
+      border-radius: 14px;
+      padding: 16px 18px;
+      box-shadow: var(--shadow);
+    }
+    .callout.gold { border-left-color: var(--gold); background: linear-gradient(to right, #fffdf5, #fff); }
+    .callout.crimson { border-left-color: var(--crimson); background: linear-gradient(to right, #fff8f8, #fff); }
+    .callout.emerald { border-left-color: var(--emerald); background: linear-gradient(to right, #f5fdf9, #fff); }
+    .callout h3 {
+      font-size: 15px;
+      font-weight: 700;
+      margin-bottom: 6px;
+      display: flex;
+      align-items: center;
+      gap: 6px;
+    }
+    .callout p, .callout li {
+      font-size: 13.5px;
+      color: var(--ink-muted);
+    }
+    .callout ul { padding-left: 18px; margin-top: 4px; }
+
+    /* Day Tabs */
+    .tab-bar {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-bottom: 18px;
+    }
+    .tab-btn {
+      border: 1px solid var(--border);
+      background: var(--surface);
+      color: var(--ink-muted);
+      font-size: 13.5px;
+      font-weight: 700;
+      padding: 9px 16px;
+      border-radius: 12px;
+      cursor: pointer;
+      transition: all 0.16s ease;
+    }
+    .tab-btn:hover { border-color: #94a3b8; color: var(--ink); }
+    .tab-btn.active {
+      background: var(--primary);
+      border-color: var(--primary);
+      color: #fff;
+      box-shadow: 0 4px 14px rgba(29, 78, 216, 0.28);
+    }
+
+    /* Day Card & Timeline */
+    .day-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      box-shadow: var(--shadow);
+      padding: 22px 24px;
+      margin-bottom: 18px;
+    }
+    .day-card.hidden { display: none; }
+    .day-header {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: 10px;
+      padding-bottom: 14px;
+      margin-bottom: 18px;
+      border-bottom: 1px dashed var(--border);
+    }
+    .day-title {
+      font-size: 19px;
+      font-weight: 800;
+    }
+    .day-tags { display: flex; flex-wrap: wrap; gap: 6px; }
+    .pill {
+      display: inline-flex;
+      align-items: center;
+      font-size: 12px;
+      font-weight: 700;
+      padding: 3px 10px;
+      border-radius: 999px;
+      background: var(--primary-soft);
+      color: var(--primary);
+    }
+    .pill.gold { background: var(--gold-soft); color: #b45309; }
+    .pill.crimson { background: var(--crimson-soft); color: var(--crimson); }
+    .pill.emerald { background: var(--emerald-soft); color: var(--emerald); }
+    .pill.purple { background: var(--purple-soft); color: var(--purple); }
+    .pill.gray { background: var(--surface-soft); color: var(--ink-muted); }
+
+    .timeline {
+      position: relative;
+      padding-left: 22px;
+    }
+    .timeline::before {
+      content: "";
+      position: absolute;
+      left: 6px;
+      top: 6px;
+      bottom: 6px;
+      width: 2px;
+      background: #dbeafe;
+    }
+    .t-item {
+      position: relative;
+      margin-bottom: 18px;
+    }
+    .t-item:last-child { margin-bottom: 0; }
+    .t-dot {
+      position: absolute;
+      left: -21px;
+      top: 5px;
+      width: 12px;
+      height: 12px;
+      border-radius: 50%;
+      background: var(--primary);
+      border: 2px solid #fff;
+      box-shadow: 0 0 0 2px #bfdbfe;
+    }
+    .t-dot.gold { background: var(--gold); box-shadow: 0 0 0 2px #fde68a; }
+    .t-dot.crimson { background: var(--crimson); box-shadow: 0 0 0 2px #fecaca; }
+    .t-dot.emerald { background: var(--emerald); box-shadow: 0 0 0 2px #a7f3d0; }
+    .t-time {
+      font-size: 13px;
+      font-weight: 800;
+      color: var(--primary);
+      margin-bottom: 2px;
+    }
+    .t-title {
+      font-size: 15.5px;
+      font-weight: 700;
+      color: var(--ink);
+      margin-bottom: 4px;
+    }
+    .t-body {
+      font-size: 13.8px;
+      color: var(--ink-muted);
+    }
+    .t-body ul { padding-left: 18px; margin-top: 4px; }
+    .t-body li { margin-bottom: 3px; }
+    .inline-tip {
+      margin-top: 8px;
+      padding: 9px 12px;
+      border-radius: 10px;
+      background: var(--gold-soft);
+      border: 1px solid #fde68a;
+      font-size: 13px;
+      color: #92400e;
+    }
+    .inline-warn {
+      margin-top: 8px;
+      padding: 9px 12px;
+      border-radius: 10px;
+      background: var(--crimson-soft);
+      border: 1px solid #fecaca;
+      font-size: 13px;
+      color: #991b1b;
+    }
+
+    /* Collapsible details */
+    details {
+      background: var(--surface-soft);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 12px 16px;
+      margin-top: 14px;
+    }
+    summary {
+      font-weight: 700;
+      font-size: 14px;
+      cursor: pointer;
+      color: var(--ink);
+      list-style: none;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+    summary::after { content: "＋"; font-weight: 800; color: var(--ink-light); }
+    details[open] summary::after { content: "－"; }
+    .details-body {
+      margin-top: 10px;
+      padding-top: 10px;
+      border-top: 1px solid var(--border);
+      font-size: 13.5px;
+      color: var(--ink-muted);
+    }
+
+    /* Hotel Filters & Cards */
+    .filter-row {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: 12px;
+      margin-bottom: 16px;
+    }
+    .toggle-budget {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      font-size: 13.5px;
+      font-weight: 600;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      padding: 8px 14px;
+      border-radius: 12px;
+      cursor: pointer;
+      user-select: none;
+    }
+    .toggle-budget input { accent-color: var(--primary); width: 16px; height: 16px; }
+
+    .hotel-group-title {
+      font-size: 16.5px;
+      font-weight: 800;
+      margin: 22px 0 12px;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+    .hotel-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(310px, 1fr));
+      gap: 14px;
+    }
+    .hotel-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 15px;
+      padding: 16px 18px;
+      box-shadow: var(--shadow);
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      transition: transform 0.16s ease, box-shadow 0.16s ease;
+    }
+    .hotel-card:hover {
+      transform: translateY(-2px);
+      box-shadow: var(--shadow-hover);
+    }
+    .hotel-card.recommended {
+      border-color: #93c5fd;
+      box-shadow: 0 6px 24px rgba(29, 78, 216, 0.09);
+    }
+    .hotel-card.soldout {
+      opacity: 0.72;
+      background: #fafafa;
+    }
+    .hotel-card.hidden { display: none; }
+    .hotel-top {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-start;
+      gap: 10px;
+      margin-bottom: 8px;
+    }
+    .hotel-name {
+      font-size: 15.5px;
+      font-weight: 800;
+      line-height: 1.35;
+      color: var(--ink);
+    }
+    .hotel-price-box {
+      text-align: right;
+      flex-shrink: 0;
+    }
+    .hotel-price {
+      font-size: 20px;
+      font-weight: 900;
+      color: #dc2626;
+      line-height: 1.1;
+    }
+    .hotel-price.soldout-text {
+      font-size: 14px;
+      color: var(--ink-light);
+    }
+    .hotel-price-sub {
+      font-size: 11px;
+      color: var(--ink-light);
+    }
+    .hotel-meta {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px;
+      margin-bottom: 10px;
+    }
+    .hotel-rooms {
+      background: var(--surface-soft);
+      border-radius: 10px;
+      padding: 9px 11px;
+      font-size: 12.8px;
+      color: var(--ink-muted);
+      margin-bottom: 10px;
+    }
+    .hotel-rooms div { margin-bottom: 3px; }
+    .hotel-rooms div:last-child { margin-bottom: 0; }
+    .hotel-notes {
+      font-size: 13px;
+      color: var(--ink-muted);
+      margin-bottom: 12px;
+    }
+    .hotel-btn {
+      display: inline-flex;
+      justify-content: center;
+      align-items: center;
+      gap: 6px;
+      width: 100%;
+      padding: 9px 14px;
+      border-radius: 10px;
+      background: #0f172a;
+      color: #fff !important;
+      font-size: 13.5px;
+      font-weight: 700;
+      text-decoration: none !important;
+      transition: background 0.16s ease;
+    }
+    .hotel-btn:hover { background: var(--primary); }
+    .hotel-btn.disabled {
+      background: #cbd5e1;
+      color: #475569 !important;
+    }
+
+    /* Pitfalls Grid */
+    .pitfall-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+      gap: 14px;
+    }
+    .pitfall-card {
+      background: var(--surface);
+      border: 1px solid #fecaca;
+      border-radius: 14px;
+      padding: 16px 18px;
+      box-shadow: var(--shadow);
+    }
+    .pitfall-card h3 {
+      font-size: 15.5px;
+      font-weight: 800;
+      color: #991b1b;
+      margin-bottom: 10px;
+    }
+    .pitfall-card ul {
+      padding-left: 18px;
+      font-size: 13.3px;
+      color: var(--ink-muted);
+    }
+    .pitfall-card li { margin-bottom: 7px; }
+    .pitfall-card strong { color: var(--ink); }
+
+    /* Interactive Checklist */
+    .check-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 20px 22px;
+      box-shadow: var(--shadow);
+    }
+    .progress-wrap {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      margin-bottom: 16px;
+    }
+    .progress-bar {
+      flex: 1;
+      height: 10px;
+      background: var(--surface-soft);
+      border-radius: 999px;
+      overflow: hidden;
+    }
+    .progress-fill {
+      height: 100%;
+      width: 0%;
+      background: linear-gradient(90deg, var(--primary), var(--emerald));
+      transition: width 0.25s ease;
+    }
+    .progress-text {
+      font-size: 13px;
+      font-weight: 700;
+      color: var(--ink-muted);
+      min-width: 78px;
+      text-align: right;
+    }
+    .check-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(290px, 1fr));
+      gap: 10px 20px;
+    }
+    .check-item {
+      display: flex;
+      align-items: flex-start;
+      gap: 10px;
+      padding: 8px 10px;
+      border-radius: 10px;
+      cursor: pointer;
+      transition: background 0.15s ease;
+      font-size: 13.8px;
+    }
+    .check-item:hover { background: var(--surface-soft); }
+    .check-item input {
+      margin-top: 4px;
+      width: 17px;
+      height: 17px;
+      accent-color: var(--emerald);
+      flex-shrink: 0;
+    }
+    .check-item.done span {
+      text-decoration: line-through;
+      color: #94a3b8;
+    }
+
+    /* Data Table */
+    .table-wrap {
+      overflow-x: auto;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      box-shadow: var(--shadow);
+    }
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 13.5px;
+    }
+    th, td {
+      padding: 11px 14px;
+      text-align: left;
+      border-bottom: 1px solid var(--border);
+    }
+    th {
+      background: var(--surface-soft);
+      font-weight: 700;
+      color: var(--ink);
+      white-space: nowrap;
+    }
+    tr:last-child td { border-bottom: none; }
+
+    footer {
+      text-align: center;
+      color: var(--ink-light);
+      font-size: 12.5px;
+      padding: 24px 16px 40px;
+      border-top: 1px solid var(--border);
+      background: var(--surface);
+    }
+
+    @media (max-width: 640px) {
+      .hero { padding: 28px 16px 26px; }
+      .day-card { padding: 16px 15px; }
+      .hotel-grid { grid-template-columns: 1fr; }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- HERO -->
+  <header class="hero">
+    <div class="hero-inner">
+      <div class="hero-badges">
+        <span class="hero-badge gold">🎆 2026.12.31 – 2027.01.03 跨年实战版</span>
+        <span class="hero-badge">🚄 高铁全锁定 + 上饶 1 天租车</span>
+        <span class="hero-badge">🛏️ 双人双床房（2张床）携程实时核价</span>
+        <span class="hero-badge">📕 融合小红书最新实况 &amp; 收藏专辑</span>
+      </div>
+      <h1>江西跨年 4 天 3 晚完全攻略</h1>
+      <p class="hero-sub">
+        南昌九龙湖无人机烟花跨年 → 葛仙村千灯夜游 → 庐山西线+东线日出雾凇全打卡。已结合您的 4 趟锁定高铁票、小红书「庐山」收藏专辑 4 篇实测干货及 2026 年 12 月 27 日携程实时双床房价整理完毕。
+      </p>
+
+      <div class="train-grid">
+        <div class="train-card">
+          <div class="train-date"><span>Day 1 · 12月31日</span><span>已锁票 ✅</span></div>
+          <div class="train-route">12:00 抵达 南昌站</div>
+          <div class="train-note">老城区站 · 住南昌站/八一广场最优</div>
+        </div>
+        <div class="train-card">
+          <div class="train-date"><span>Day 2 · 1月1日</span><span>已锁票 ✅</span></div>
+          <div class="train-route">09:00–10:30 南昌站 → 上饶站</div>
+          <div class="train-note">10:45 上饶站提车 · 卡 24h 只付 1 天</div>
+        </div>
+        <div class="train-card">
+          <div class="train-date"><span>Day 3 · 1月2日</span><span>已锁票 ✅</span></div>
+          <div class="train-route">10:30–12:30 上饶站 → 庐山站</div>
+          <div class="train-note">09:30 还车 · 庐山站打车 15 分钟到索道</div>
+        </div>
+        <div class="train-card">
+          <div class="train-date"><span>Day 4 · 1月3日</span><span>已锁票 ✅</span></div>
+          <div class="train-route">15:20 九江站 出发返程</div>
+          <div class="train-note">小天池坐北门大巴下山直奔九江站</div>
+        </div>
+      </div>
+
+      <div class="weather-strip">
+        <div class="weather-pill">🌤️ <strong>12.31 南昌</strong>：多云转阴偶有弱降水，5–14℃，江/湖面阵风阴冷</div>
+        <div class="weather-pill">🌦️ <strong>1.1 葛仙村(铅山)</strong>：白天小雨转夜间阴，5–12℃，微风利烟花</div>
+        <div class="weather-pill">❄️ <strong>1.2–1.3 庐山山顶</strong>：多云，山顶早晚约 0℃（风口 -5℃），小天池/高海拔有残雪雾凇</div>
+      </div>
+    </div>
+  </header>
+
+  <!-- STICKY NAV -->
+  <nav class="nav-wrap">
+    <div class="nav-inner">
+      <a class="nav-link active" href="#overview">核心决策与动线</a>
+      <a class="nav-link" href="#itinerary">4天逐日攻略</a>
+      <a class="nav-link" href="#hotels">携程双床房实价</a>
+      <a class="nav-link" href="#nanchang-extra">南昌跨年/周边核查</a>
+      <a class="nav-link" href="#pitfalls">小红书避坑黑名单</a>
+      <a class="nav-link" href="#checklist">行前清单 &amp; 装备</a>
+    </div>
+  </nav>
+
+  <main class="container">
+
+    <!-- SECTION 1: OVERVIEW -->
+    <section id="overview">
+      <div class="section-head">
+        <h2 class="section-title">🧭 四大核心省钱省时策略（行前必读）</h2>
+        <span class="section-desc">结合 4 趟锁定高铁 + 小红书实测 + 携程双床房实时行情</span>
+      </div>
+      <div class="callout-grid">
+        <div class="callout gold">
+          <h3>🎆 策略 1：南昌跨年认准九龙湖，别跑错赣江</h3>
+          <p><strong>12 月 31 日晚滕王阁旁赣江没有烟花秀</strong>（仅春节大年初一和国庆燃放）。当晚官方大型烟花设在<strong>红谷滩九龙湖公园</strong>（20:00 / 23:00 两场《三角洲行动》无人机烟花秀，免费免预约）。进出南昌都是老城区<strong>南昌站</strong>，住南昌站西广场或八一广场，地铁 2 号线一条线直通九龙湖与南昌站。</p>
+        </div>
+        <div class="callout emerald">
+          <h3>🚗 策略 2：上饶 24h 租车 &amp; 第 2 晚省 ¥1,300+ 选择</h3>
+          <p><strong>1.1 10:45 上饶站提车 → 1.2 09:45 还车</strong>，严卡 24 小时只付 1 天租车费。实查携程：1.1 葛仙村景区内双床房为 <strong>¥1,718–¥2,158</strong>（含2早+2日门票+孔明灯/部分含索道）；如预算严控 500 档，看完 21:00 烟花开车 1 小时回<strong>上饶高铁站</strong>住 <strong>¥306 智选假日</strong>或 <strong>¥434 桔子水晶</strong>（4.9分），立省 ¥1,300+。</p>
+        </div>
+        <div class="callout">
+          <h3>🚡 策略 3：庐山「单程上行索道 75 + 北门大巴 10」</h3>
+          <p>您的票是<strong>庐山站进、九江站出</strong>！庐山站离西门索道仅 15–20 分钟，九江站离北门仅 20–30 分钟。<strong>1.2 只买单程上行索道 75 元</strong>（别买 120 元往返），<strong>1.3 从小天池坐北门大巴（10 元）</strong>下山打车 20 分钟到九江站，既省 60+ 元又彻底躲开元旦中午索道 2–3 小时大长队！</p>
+        </div>
+        <div class="callout crimson">
+          <h3>🌅 策略 4：1.2 下午 16:00 准点抢 1.3 日出专车</h3>
+          <p>冬季庐山常规观光车 <strong>7:00–7:30</strong> 才首班，铁定错过 07:05–07:15 日出，且牯岭镇内看不到日出！务必在 <strong>1 月 2 日 16:00</strong> 打开微信 <strong>「庐山一机游」→ 庐山观日出服务</strong> 抢含鄱口中巴（35元/人）或仰天坪小车（45元/人上门接送）；如预报阴雨入口自动关闭，需联系酒店约拼车。</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 2: 4-DAY ITINERARY -->
+    <section id="itinerary">
+      <div class="section-head">
+        <h2 class="section-title">📅 4 天 3 晚精准时间轴（含西线+东线全打卡）</h2>
+        <span class="section-desc">点击顶部按钮可单日聚焦或展开全部 4 天</span>
+      </div>
+
+      <div class="tab-bar" id="dayTabs">
+        <button class="tab-btn active" data-day="all">展开全部 4 天</button>
+        <button class="tab-btn" data-day="d1">Day 1 · 12.31 南昌跨年</button>
+        <button class="tab-btn" data-day="d2">Day 2 · 1.1 葛仙村</button>
+        <button class="tab-btn" data-day="d3">Day 3 · 1.2 庐山西线</button>
+        <button class="tab-btn" data-day="d4">Day 4 · 1.3 庐山东线返程</button>
+      </div>
+
+      <!-- DAY 1 -->
+      <article class="day-card" data-day="d1">
+        <div class="day-header">
+          <div class="day-title">Day 1｜12 月 31 日（周四）：南昌半日游 + 九龙湖跨年</div>
+          <div class="day-tags">
+            <span class="pill">12:00 到南昌站</span>
+            <span class="pill gold">九龙湖免费烟花</span>
+            <span class="pill emerald">住南昌站 / 八一广场</span>
+          </div>
+        </div>
+        <div class="timeline">
+          <div class="t-item">
+            <div class="t-dot"></div>
+            <div class="t-time">12:00 – 13:30｜抵达南昌站 &amp; 办理入住</div>
+            <div class="t-title">就近放行李 + 吃南昌拌粉瓦罐汤</div>
+            <div class="t-body">
+              出<strong>老城区南昌火车站</strong>，直接去酒店放行李。因次日 09:00 仍在南昌站发车且 1.1 早 7:00 八一广场升旗散场易堵，<strong>首选南昌站西广场（锦怡大酒店 ¥338 双床）或八一广场 2 号线旁（全季武商MALL店 ¥552 双床）</strong>。
+            </div>
+          </div>
+          <div class="t-item">
+            <div class="t-dot"></div>
+            <div class="t-time">14:00 – 17:30｜老城精华逛吃 + 错峰晚饭</div>
+            <div class="t-title">万寿宫历史文化街区 → 滕王阁外围 / 王勃广场</div>
+            <div class="t-body">
+              <ul>
+                <li><strong>万寿宫跨年奇妙夜</strong>（免费）：今年主打 AI 主题（数字人同框、AI 次元音乐会、赛博光影倒数）+ 传统花灯街。小红书 12.26 实拍已“人从众”，<strong>务必 17:00 前吃晚饭</strong>（可提前取号或去蛤蟆街错峰）。</li>
+                <li><strong>滕王阁与一江两岸灯光秀</strong>：18:00 亮灯（常规至 22:30，跨年夜延时）；外围王勃广场江畔免费看夜景即可，不需为看烟花留守江边。</li>
+              </ul>
+            </div>
+          </div>
+          <div class="t-item">
+            <div class="t-dot gold"></div>
+            <div class="t-time">18:45 – 21:00（或 23:35）｜跨年重头戏：九龙湖无人机烟花秀</div>
+            <div class="t-title">《三角洲行动》· 江西南昌夜坝无人机烟花秀（免费免预约）</div>
+            <div class="t-body">
+              <ul>
+                <li><strong>交通</strong>：从南昌站 / 八一广场乘 <strong>地铁 2 号线免换乘直达</strong>（约 40 分钟）至 <strong>九龙湖南站（2 号口）</strong>，出站步行 2 分钟即达！当日 <strong>16:00 起周边道路管制、严禁私飞无人机</strong>，切勿打车硬闯。</li>
+                <li><strong>精确两场时间</strong>：第一场《大坝回忆录》<strong>20:00–20:20</strong>（烟花实放 4分30秒 + 无人机）；第二场《所有微光，凝成群星》<strong>23:00–23:25</strong>（烟花实放 10分30秒 + 近 5000 架无人机压轴，22:45–23:35 直播）。<strong>注意：23:25 结束，不是 0 点！</strong></li>
+                <li><strong>实拍正面 C 位</strong>：<strong>九龙湖公园南岸 · 铂尔曼酒店北侧环湖步道</strong>（无人机图案正面朝南不反字、带湖面倒影）；高处备选公园图书馆对面小山丘；北岸卢塞恩小镇人少但无人机可能反字。</li>
+              </ul>
+              <div class="inline-tip">
+                💡 <strong>体力最优解（强推）</strong>：因 1.1 早上 08:15 就要去赶 09:00 高铁，<strong>建议看 20:00 第一场</strong> → 20:40 坐 2 号线回老城，21:30 顺路打卡<strong>八一广场武商 MALL 光影秀/飘雪</strong>（19:30–次日01:00）后回酒店睡饱！如冲 23:00 压轴场，行前务必看“南昌地铁”延时公告（去年延至 02:00）。1.1 清晨果断放弃八一广场 7:00 升旗。
+              </div>
+            </div>
+          </div>
+        </div>
+      </article>
+
+      <!-- DAY 2 -->
+      <article class="day-card" data-day="d2">
+        <div class="day-header">
+          <div class="day-title">Day 2｜1 月 1 日（周五）：南昌站 → 上饶站租车 → 葛仙村千灯夜游</div>
+          <div class="day-tags">
+            <span class="pill">09:00–10:30 高铁</span>
+            <span class="pill emerald">10:45 提车(24h)</span>
+            <span class="pill gold">21:00 孔明灯+烟花</span>
+          </div>
+        </div>
+        <div class="timeline">
+          <div class="t-item">
+            <div class="t-dot"></div>
+            <div class="t-time">08:15 – 11:55｜早班高铁 + 24小时卡点提车</div>
+            <div class="t-title">南昌站 09:00 → 上饶站 10:30 → 10:45 提车 → 葛仙村</div>
+            <div class="t-body">
+              <ul>
+                <li>若住滕王阁/万寿宫，<strong>07:45 必须出门</strong>（避开 07:00–07:30 八一广场元旦升旗散场拥堵）；住南昌站西广场 08:25 步行进站即可。</li>
+                <li>租车下单卡 <strong>1.1 10:45 取车 — 1.2 09:45 还车</strong>，完美卡在 24 小时内只算 1 天租金！上饶站走高速到葛仙村约 <strong>69 km / 1 小时 10 分钟</strong>（高速费约 17 元）。</li>
+              </ul>
+            </div>
+          </div>
+          <div class="t-item">
+            <div class="t-dot emerald"></div>
+            <div class="t-time">12:00 – 14:15｜先上葛仙山 + 吃免费斋饭（不走回头路）</div>
+            <div class="t-title">入园放行李 → 索道登葛仙山 → 大葛仙殿祈福与斋堂午餐</div>
+            <div class="t-body">
+              <ul>
+                <li>住园内走<strong>游客中心 2 楼住客通道</strong>办入住寄行李；不住园内停主停车场（约 10 元/天）。</li>
+                <li><strong>先坐索道上山</strong>（单程 &lt;15 分钟，索道 <strong>17:00 后只下不上</strong>）→ 逛大葛仙殿祈福（求签需掷三次圣杯）→ <strong>趁 10:10–14:00 在大葛仙殿左侧领餐券、右侧斋堂吃免费斋饭</strong>！</li>
+                <li><strong>14:00 左右索道下山</strong>，避开 16:30 下山排队高峰。</li>
+              </ul>
+              <div class="inline-warn">⚠️ <strong>避坑</strong>：警惕索道出口处“免费写红绸祈福”的私人摊位，进去后会诱导捐钱。</div>
+            </div>
+          </div>
+          <div class="t-item">
+            <div class="t-dot"></div>
+            <div class="t-time">14:30 – 17:45｜古村互动 + 封神蓝调大片</div>
+            <div class="t-title">灵宝仙街 → 小黄鱼贴贴 → 众妙阁楼上蓝调俯拍</div>
+            <div class="t-body">
+              <ul>
+                <li>逛灵宝仙街、月牙湖、灵宝瀑布（整点/半点放水），找 NPC 玩投壶/猜拳<strong>刷“仙村银票”</strong>换河灯或小吃券。</li>
+                <li><strong>小黄鱼贴贴</strong>：镇物文化馆旁摇铃铛触发（约 15:30–16:30、18:30–19:30，周五正常开放）。</li>
+                <li><strong>小红书封神机位</strong>：傍晚蓝调时刻<strong>登上【众妙阁】楼上俯拍下方湖面游船、锦鲤与水雾</strong>。</li>
+              </ul>
+            </div>
+          </div>
+          <div class="t-item">
+            <div class="t-dot gold"></div>
+            <div class="t-time">17:45 – 21:30｜错峰晚饭 + 千灯巡游 + 孔明灯烟花秀</div>
+            <div class="t-title">星辰广场电子孔明灯放飞 &amp; 烟花压轴</div>
+            <div class="t-body">
+              <ul>
+                <li><strong>务必 18:00 前吃晚饭</strong>（防排队 40 分钟 &amp; 20:00 后铅山烫粉卖光）；顺手去星辰广场旁“圆方”租电子孔明灯（约 25 元+押金 50 可退，<strong>⚠️ 自带油性笔</strong>，现场笔常没水）。</li>
+                <li>入园扫码核对 1.1 当日节目单，常规连看：17:30 亮灯 → 鱼灯/千灯巡游 → 众妙阁非遗火壶 → <strong>约 21:00 星辰广场孔明灯 + 烟花秀</strong>（全景机位站<strong>观众席后半部分或中间靠右</strong>，提前 30 分钟占位；看完立刻退押金）。</li>
+              </ul>
+              <div class="inline-tip">
+                🏨 <strong>今晚住宿二选一</strong>：① <strong>体验优先</strong>住景区内 <strong>月染仙居(¥1,938) / 枕山宿(¥1,718)</strong>（均含2早+2日门票+孔明灯，步行回房）；② <strong>预算 500 档优先</strong>：21:20 散场开车 1 小时回上饶高铁站住 <strong>智选假日(¥306含2早) / 桔子水晶(¥434，4.9分)</strong>，省下 ¥1,300+ 且次日早上步行还车进站更从容！
+              </div>
+            </div>
+          </div>
+        </div>
+      </article>
+
+      <!-- DAY 3 -->
+      <article class="day-card" data-day="d3">
+        <div class="day-header">
+          <div class="day-title">Day 3｜1 月 2 日（周六）：上饶还车 → 庐山站 → 庐山【西线全打卡】+ 日落</div>
+          <div class="day-tags">
+            <span class="pill">10:30–12:30 高铁</span>
+            <span class="pill purple">单程上行索道 ¥75</span>
+            <span class="pill gold">16:00 抢次日日出车</span>
+          </div>
+        </div>
+        <div class="timeline">
+          <div class="t-item">
+            <div class="t-dot"></div>
+            <div class="t-time">08:15 – 12:30｜还车 + 直达高铁抵庐山站</div>
+            <div class="t-title">葛仙村出发 → 09:30 上饶站还车 → 10:30 高铁 → 12:30 庐山站</div>
+            <div class="t-body">
+              若住葛仙村，08:15 出发 09:30 到上饶站还车（留 15 分钟加油验车）；若住上饶高铁站，09:30 下楼还车进站即可。
+            </div>
+          </div>
+          <div class="t-item">
+            <div class="t-dot purple"></div>
+            <div class="t-time">12:30 – 13:45｜极速上山（融合您收藏笔记精华）</div>
+            <div class="t-title">庐山站打车 → 西门索道单程上山 → 牯岭镇放行李</div>
+            <div class="t-body">
+              <ul>
+                <li>12:30 抵<strong>庐山站</strong>，直接打车 <strong>15–20 分钟（30–40 元）</strong>冲到<strong>庐山交通索道下站</strong>（比等出站左边 10 元接驳大巴快 20 分钟，且刚好错开 8:45–11:00 上山大高峰）。</li>
+                <li>现场买 <strong>门票 ¥160 + 单程上行索道 ¥75</strong>（10 分钟直达山顶，<strong>可带行李箱</strong>，索道口也有寄存柜）；<strong>出索道站直接买 ¥70 山上观光车 7 日票</strong>，回牯岭正街酒店放行李。</li>
+              </ul>
+            </div>
+          </div>
+          <div class="t-item">
+            <div class="t-dot"></div>
+            <div class="t-time">13:45 – 16:15｜【西线精华 + 电站大坝】</div>
+            <div class="t-title">街心公园 → 如琴湖/花径 → 锦绣谷 → 电站大坝</div>
+            <div class="t-body">
+              <ul>
+                <li><strong>街心公园（牯岭正街观景台）</strong>：拍您收藏第 1/2 篇同款“白雪红屋顶童话小镇”封面机位，现场有<strong>免费姜茶</strong>！</li>
+                <li><strong>如琴湖 + 花径</strong>（最先冲！您收藏第 3 篇提醒非暴雪天午后雪易化，趁早拍湖心亭水墨大片）。</li>
+                <li><strong>锦绣谷</strong>（走悬崖栈道看冰挂；<strong>⚠️ 有猴子，绝不拎塑料袋、不喂食</strong>；按第 2 篇避坑直接<strong>跳过仙人洞与大天池</strong>）。</li>
+                <li><strong>电站大坝</strong>（您收藏第 2/4 篇力推：雪后碧绿水面倒映山林极出片）。</li>
+              </ul>
+            </div>
+          </div>
+          <div class="t-item">
+            <div class="t-dot crimson"></div>
+            <div class="t-time">16:00 准点闹钟｜抢 1.3 清晨观日出专车！</div>
+            <div class="t-title">微信「庐山一机游」→ 庐山观日出服务</div>
+            <div class="t-body">
+              <strong>隐藏规则</strong>：提前一天 <strong>16:00 开放</strong>；若预报次日阴雨会自动关闭入口，能买到票说明大概率有日出！<br/>
+              • <strong>含鄱口中巴 ¥35/人</strong>（系统指定站点如运管所，坐满即发无电话提醒，6:10前候车）；<br/>
+              • <strong>仰天坪小车 ¥45/人</strong>（海拔更高，<strong>可上门接送</strong>）。若售罄或关闭，立刻让酒店约凌晨拼车（25–45元/人）。
+            </div>
+          </div>
+          <div class="t-item">
+            <div class="t-dot gold"></div>
+            <div class="t-time">16:20 – 18:10｜小天池雾凇日落 &amp; 步行回镇避排队</div>
+            <div class="t-title">望江亭 → 庐山牌坊 → 小天池日落（17:00–17:30）</div>
+            <div class="t-body">
+              <ul>
+                <li>12 月 26 日实测<strong>小天池雾凇/残雪留存最多</strong>；往小天池路上景色密集（牌坊旁加油站有厕所），<strong>台阶陡滑必穿金属冰爪</strong>！</li>
+                <li><strong>第 3 篇血泪神技巧</strong>：17:30 日落后观光车排半小时起步，<strong>直接步行 30 分钟回牯岭镇</strong>，一路拍红屋顶亮灯童话夜景！</li>
+                <li><strong>晚饭推荐</strong>：<strong>庐味地道庐山菜·乡野土菜美食（牯岭街店）</strong> 或 <strong>全季酒店餐厅</strong>（避坑“金四季”）；顺手买 2 桶泡面放房应急。</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </article>
+
+      <!-- DAY 4 -->
+      <article class="day-card" data-day="d4">
+        <div class="day-header">
+          <div class="day-title">Day 4｜1 月 3 日（周日）：5:30 日出雾凇 → 【东线全精华】→ 15:20 九江站返程</div>
+          <div class="day-tags">
+            <span class="pill gold">05:30 含鄱口日出</span>
+            <span class="pill emerald">芦林湖 + 美庐 + 五老峰</span>
+            <span class="pill">15:20 九江站发车</span>
+          </div>
+        </div>
+        <div class="timeline">
+          <div class="t-item">
+            <div class="t-dot gold"></div>
+            <div class="t-time">05:30 – 07:40｜东线①：含鄱口日出 &amp; 雾凇</div>
+            <div class="t-title">06:00 坐日出专车 → 含鄱口看 07:05–07:15 日出</div>
+            <div class="t-body">
+              <ul>
+                <li><strong>隐藏机位</strong>：到含鄱口观景平台后，<strong>平台旁有座小山沿简易小路往上爬一小段</strong>，视野更开阔、可远眺鄱阳湖（风口体感 -5℃ 以下，穿冰爪+手机贴暖宝宝）。</li>
+                <li><strong>07:30 前</strong>务必上返程车回镇上（坐满提前发）；如大雾没看到日出别硬冻，改 9:00–11:00 碰云海。</li>
+              </ul>
+            </div>
+          </div>
+          <div class="t-item">
+            <div class="t-dot"></div>
+            <div class="t-time">07:45 – 09:20｜退房寄行李 + 东线②：芦林湖 &amp; 美庐</div>
+            <div class="t-title">早饭 → 酒店前台免费寄存行李 → 芦林湖无人小路 → 美庐别墅</div>
+            <div class="t-body">
+              按您收藏第 2 篇宝藏机位：<strong>芦林湖往庐山博物馆方向走有一条无人的路</strong>，静谧极出片；随后顺游东谷核心地标<strong>美庐别墅</strong>。
+            </div>
+          </div>
+          <div class="t-item">
+            <div class="t-dot emerald"></div>
+            <div class="t-time">09:30 – 11:30｜东线③：五老峰精华版（9点后再去！）</div>
+            <div class="t-title">一峰 → 跳过二峰 → 登三峰俯瞰全景折返</div>
+            <div class="t-body">
+              <ul>
+                <li>严守第 4 篇干货：<strong>9 点后再去五老峰</strong>（太早雾没散啥也看不到）；<strong>二峰不顺路直接跳过</strong>，走 <strong>一峰 → 三峰</strong>（层峦叠嶂、云海最绝），约 1.5 小时轻松折返。</li>
+                <li>若遇冰雪结冰五老峰观光车停运，则无缝改为<strong>庐山植物园 + 庐山会议旧址</strong>。</li>
+                <li><strong>坚决舍弃三叠泉</strong>（冬雪易封路 + 来回 2600 级台阶 3 小时 + 需回镇拿行李，硬塞必误 15:20 高铁）。</li>
+              </ul>
+            </div>
+          </div>
+          <div class="t-item">
+            <div class="t-dot crimson"></div>
+            <div class="t-time">11:30 – 15:20｜早吃午饭 + 双保险下山直奔「九江站」</div>
+            <div class="t-title">12:30 小天池坐北门大巴下山 → 约 14:05 抵九江站 → 15:20 Go Home</div>
+            <div class="t-body">
+              <ul>
+                <li><strong>11:30–12:20</strong>：牯岭街吃午饭 → 回酒店取行李。</li>
+                <li><strong>首选方案（省钱 + 避索道长队）</strong>：12:30 在<strong>小天池乘车点</strong>坐 <strong>北门大巴（¥10，盘山约 50 分钟）</strong> → 13:25 抵<strong>庐山北门</strong> → 打车 <strong>20–30 分钟（30–40 元）直达九江站</strong> → 约 <strong>14:00–14:15 进站</strong>，留足 1 小时+检票！</li>
+                <li><strong>备选方案（怕晕车或北门停运）</strong>：12:25 先看索道上站排队，若排队 &lt;30 分钟可临时补买 <strong>¥65 下行索道票</strong>（10 分钟下山）→ 索道下站打车 <strong>35–40 分钟（50–70 元）直达九江站</strong>（千万别在午后高峰硬等 57 路公交）。</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </article>
+    </section>
+
+    <!-- SECTION 3: HOTELS WITH LIVE CTRIP LINKS & PRICES -->
+    <section id="hotels">
+      <div class="section-head">
+        <h2 class="section-title">🏨 携程实时「双床房（2张床）」比价与直达预订</h2>
+        <span class="section-desc">2026年12月27日携程实时核验（1间房·2成人，含领券/会员可见价，结算以携程订单页为准）</span>
+      </div>
+
+      <div class="filter-row">
+        <div class="tab-bar" id="hotelTabs" style="margin-bottom:0;">
+          <button class="tab-btn active" data-night="all">全部 3 晚 (19家)</button>
+          <button class="tab-btn" data-night="n1">第1晚 12.31 南昌</button>
+          <button class="tab-btn" data-night="n2">第2晚 1.1 葛仙村/上饶</button>
+          <button class="tab-btn" data-night="n3">第3晚 1.2 庐山山顶</button>
+        </div>
+        <label class="toggle-budget">
+          <input type="checkbox" id="budgetFilter" />
+          <span>只看双床房 ≤ ¥600（500元档高性价比）</span>
+        </label>
+      </div>
+
+      <!-- NIGHT 1 -->
+      <div class="hotel-night-block" data-night="n1">
+        <div class="hotel-group-title">📍 第 1 晚｜南昌（2026-12-31 入住 → 2027-01-01 退房）<span class="pill emerald">全部有双床房</span></div>
+        <div class="hotel-grid">
+
+          <div class="hotel-card recommended" data-night="n1" data-price="338">
+            <div>
+              <div class="hotel-top">
+                <div class="hotel-name">锦怡大酒店(南昌八一广场火车站店)</div>
+                <div class="hotel-price-box">
+                  <div class="hotel-price">¥338<span style="font-size:12px;">起</span></div>
+                  <div class="hotel-price-sub">双床房实价</div>
+                </div>
+              </div>
+              <div class="hotel-meta">
+                <span class="pill emerald">⭐ 4.6分 (3738评)</span>
+                <span class="pill">🌟 赶09:00早车首选</span>
+                <span class="pill crimson">仅剩1–2间</span>
+              </div>
+              <div class="hotel-rooms">
+                <div><strong>优享双床</strong>(2×1.2m, 26㎡, 无早)：<strong>¥338</strong> (剩1间)</div>
+                <div><strong>臻选双床</strong>(2×1.2m, 26㎡, <strong>含2早</strong>)：<strong>¥369</strong> (剩2间)</div>
+              </div>
+              <p class="hotel-notes">正对南昌站西广场，<strong>步行 2–3 分钟进站</strong>、楼下即地铁 2/4 号线直达九龙湖！隔音在线、早餐含拌粉瓦罐汤；仅装修偏老牌复古。</p>
+            </div>
+            <a class="hotel-btn" target="_blank" rel="noopener" href="https://hotels.ctrip.com/hotels/detail/?hotelId=514317&checkIn=2026-12-31&checkOut=2027-01-01&crn=1&adult=2">去携程查看双床房 / 预订 →</a>
+          </div>
+
+          <div class="hotel-card recommended" data-night="n1" data-price="552">
+            <div>
+              <div class="hotel-top">
+                <div class="hotel-name">全季酒店(南昌八一广场武商Mall店)</div>
+                <div class="hotel-price-box">
+                  <div class="hotel-price">¥552<span style="font-size:12px;">起</span></div>
+                  <div class="hotel-price-sub">双床房实价</div>
+                </div>
+              </div>
+              <div class="hotel-meta">
+                <span class="pill emerald">⭐ 4.7分 (307评)</span>
+                <span class="pill">🌟 2026.05新开首选</span>
+              </div>
+              <div class="hotel-rooms">
+                <div><strong>商务双床</strong>(2×1.35m宽床, 29㎡)：<strong>¥552</strong>(无早) / ¥626(2早)</div>
+                <div><strong>精选家庭房</strong>(1大+1双人床, 34㎡)：¥585(无早)</div>
+              </div>
+              <p class="hotel-notes">2026 年 5 月新开「晓山青」版，近八一广场站（2 号线 3 站到南昌站、直达九龙湖），下楼即商圈。⚠️ 带箱避开八一广场站 2 号口楼梯。</p>
+            </div>
+            <a class="hotel-btn" target="_blank" rel="noopener" href="https://hotels.ctrip.com/hotels/detail/?hotelId=134331304&checkIn=2026-12-31&checkOut=2027-01-01&crn=1&adult=2">去携程查看双床房 / 预订 →</a>
+          </div>
+
+          <div class="hotel-card recommended" data-night="n1" data-price="482">
+            <div>
+              <div class="hotel-top">
+                <div class="hotel-name">美豪丽致酒店(万寿宫滕王阁店)</div>
+                <div class="hotel-price-box">
+                  <div class="hotel-price">¥482<span style="font-size:12px;">起</span></div>
+                  <div class="hotel-price-sub">双床含2早</div>
+                </div>
+              </div>
+              <div class="hotel-meta">
+                <span class="pill emerald">⭐ 4.8分 (12467评)</span>
+                <span class="pill gold">46㎡大空间+含2早</span>
+              </div>
+              <div class="hotel-rooms">
+                <div><strong>豪华双床</strong>(2×1.35m宽床, <strong>46㎡</strong>, 含2早+下午茶/深夜一碗面)：<strong>¥482</strong></div>
+              </div>
+              <p class="hotel-notes">万寿宫片区超高口碑！服务天花板级热情、房间超大且含早+宵夜，性价比极高。唯一缺点是不贴地铁口，1.1 早需 07:45 打车去南昌站。</p>
+            </div>
+            <a class="hotel-btn" target="_blank" rel="noopener" href="https://hotels.ctrip.com/hotels/detail/?hotelId=53573946&checkIn=2026-12-31&checkOut=2027-01-01&crn=1&adult=2">去携程查看双床房 / 预订 →</a>
+          </div>
+
+          <div class="hotel-card" data-night="n1" data-price="405">
+            <div>
+              <div class="hotel-top">
+                <div class="hotel-name">汉庭酒店(南昌火车站东广场店)</div>
+                <div class="hotel-price-box">
+                  <div class="hotel-price">¥405<span style="font-size:12px;">起</span></div>
+                  <div class="hotel-price-sub">双床房实价</div>
+                </div>
+              </div>
+              <div class="hotel-meta">
+                <span class="pill emerald">⭐ 4.6分 (1080评)</span>
+                <span class="pill crimson">房量紧张</span>
+              </div>
+              <div class="hotel-rooms">
+                <div><strong>双床房</strong>(投屏, 2×1.2m, 20㎡)：<strong>¥405</strong>(无早) / ¥451(2早)</div>
+              </div>
+              <p class="hotel-notes">紧邻南昌站东广场，赶早车极稳、2026 住客实测干净；缺点是晚上周边较冷清。⚠️ 认准“东广场店”，避开丁公路南的“火车站地铁站店”！</p>
+            </div>
+            <a class="hotel-btn" target="_blank" rel="noopener" href="https://hotels.ctrip.com/hotels/detail/?hotelId=918036&checkIn=2026-12-31&checkOut=2027-01-01&crn=1&adult=2">去携程查看双床房 / 预订 →</a>
+          </div>
+
+          <div class="hotel-card" data-night="n1" data-price="498">
+            <div>
+              <div class="hotel-top">
+                <div class="hotel-name">南昌滕王阁美居江景酒店</div>
+                <div class="hotel-price-box">
+                  <div class="hotel-price">¥498<span style="font-size:12px;">起</span></div>
+                  <div class="hotel-price-sub">双床房实价</div>
+                </div>
+              </div>
+              <div class="hotel-meta">
+                <span class="pill emerald">⭐ 4.7分 (7900评)</span>
+                <span class="pill gold">过马路即滕王阁</span>
+                <span class="pill crimson">各剩4间</span>
+              </div>
+              <div class="hotel-rooms">
+                <div><strong>高级双床</strong>(2×1.1m, 26㎡)：<strong>¥498</strong>(无早) / ¥573(1早)</div>
+                <div><strong>豪华双床</strong>(2×1.2m, 26–28㎡)：<strong>¥538</strong>(无早) / ¥614(1早)</div>
+              </div>
+              <p class="hotel-notes">实测双床房看滕王阁视角比 L 型大床房更好！网约车可直达楼下，有夜酒。注意：中央空调无法单独调温，1.1 早需 07:45 出门赶车。</p>
+            </div>
+            <a class="hotel-btn" target="_blank" rel="noopener" href="https://hotels.ctrip.com/hotels/detail/?hotelId=67020843&checkIn=2026-12-31&checkOut=2027-01-01&crn=1&adult=2">去携程查看双床房 / 预订 →</a>
+          </div>
+
+          <div class="hotel-card" data-night="n1" data-price="547">
+            <div>
+              <div class="hotel-top">
+                <div class="hotel-name">南昌滕王阁八一广场丽柏酒店</div>
+                <div class="hotel-price-box">
+                  <div class="hotel-price">¥547<span style="font-size:12px;">起</span></div>
+                  <div class="hotel-price-sub">双床含2早</div>
+                </div>
+              </div>
+              <div class="hotel-meta">
+                <span class="pill emerald">⭐ 4.6分 (630评)</span>
+                <span class="pill">2026新开 · 含2早</span>
+                <span class="pill crimson">房量紧张</span>
+              </div>
+              <div class="hotel-rooms">
+                <div><strong>豪华双床</strong>(2×1.35m, 26–32㎡, 含2早)：<strong>¥547</strong></div>
+                <div><strong>豪华景观双床</strong>(32–35㎡, 含2早)：<strong>¥596</strong> (剩2间)</div>
+              </div>
+              <p class="hotel-notes">东湖区叠山路 248 号（墩子塘站步行 &lt;100m，携程查无“万寿宫地铁站店”同名店，此店为老城核心丽柏）。设施新、双床宽敞。</p>
+            </div>
+            <a class="hotel-btn" target="_blank" rel="noopener" href="https://hotels.ctrip.com/hotels/detail/?hotelId=133669339&checkIn=2026-12-31&checkOut=2027-01-01&crn=1&adult=2">去携程查看双床房 / 预订 →</a>
+          </div>
+
+          <div class="hotel-card" data-night="n1" data-price="593">
+            <div>
+              <div class="hotel-top">
+                <div class="hotel-name">南昌滕王阁八一馆江景亚朵见野酒店</div>
+                <div class="hotel-price-box">
+                  <div class="hotel-price">¥593<span style="font-size:12px;">起</span></div>
+                  <div class="hotel-price-sub">双床房实价</div>
+                </div>
+              </div>
+              <div class="hotel-meta">
+                <span class="pill emerald">⭐ 4.8分 (704评)</span>
+                <span class="pill">2026.04新开</span>
+                <span class="pill crimson">基础双床剩1间</span>
+              </div>
+              <div class="hotel-rooms">
+                <div><strong>行政双床</strong>(2×1.35m, 32㎡, 无早)：<strong>¥593</strong> (剩1间)</div>
+                <div><strong>尊享江景双床</strong>(35–41㎡, 无早)：<strong>¥713</strong></div>
+              </div>
+              <p class="hotel-notes">老城少有的“2026 新开 + 隔音好 + 江景”组合，近大士院与八一馆站；1.1 早打车去南昌站约 20 分钟（建议 07:45 出门）。</p>
+            </div>
+            <a class="hotel-btn" target="_blank" rel="noopener" href="https://hotels.ctrip.com/hotels/detail/?hotelId=134401307&checkIn=2026-12-31&checkOut=2027-01-01&crn=1&adult=2">去携程查看双床房 / 预订 →</a>
+          </div>
+
+        </div>
+      </div>
+
+      <!-- NIGHT 2 -->
+      <div class="hotel-night-block" data-night="n2">
+        <div class="hotel-group-title">📍 第 2 晚｜葛仙村景区内 vs 上饶高铁站（2027-01-01 入住 → 2027-01-02 退房）</div>
+        <div class="hotel-grid">
+
+          <div class="hotel-card recommended" data-night="n2" data-price="306">
+            <div>
+              <div class="hotel-top">
+                <div class="hotel-name">上饶高铁站智选假日酒店</div>
+                <div class="hotel-price-box">
+                  <div class="hotel-price">¥306<span style="font-size:12px;">起</span></div>
+                  <div class="hotel-price-sub">双床含2早</div>
+                </div>
+              </div>
+              <div class="hotel-meta">
+                <span class="pill emerald">⭐ 4.8分 (2924评)</span>
+                <span class="pill gold">🌟 500档省钱王者</span>
+              </div>
+              <div class="hotel-rooms">
+                <div><strong>高级房·双床</strong>(2×1.2m, 28㎡, <strong>含2早+上饶站接送</strong>)：<strong>¥306</strong></div>
+                <div><strong>高楼层高级双床</strong>(含2早)：¥473</div>
+              </div>
+              <p class="hotel-notes">小红书实测“旺季不乱涨价、双早品质领先”。1.1 看完葛仙村 21:00 烟花开车 1h 回住，比景区内立省 ¥1,400+，次日 09:30 下楼还车无缝坐高铁！</p>
+            </div>
+            <a class="hotel-btn" target="_blank" rel="noopener" href="https://hotels.ctrip.com/hotels/detail/?hotelId=127890807&checkIn=2027-01-01&checkOut=2027-01-02&crn=1&adult=2">去携程查看双床房 / 预订 →</a>
+          </div>
+
+          <div class="hotel-card recommended" data-night="n2" data-price="434">
+            <div>
+              <div class="hotel-top">
+                <div class="hotel-name">上饶高铁站桔子水晶酒店</div>
+                <div class="hotel-price-box">
+                  <div class="hotel-price">¥434<span style="font-size:12px;">起</span></div>
+                  <div class="hotel-price-sub">双床房实价</div>
+                </div>
+              </div>
+              <div class="hotel-meta">
+                <span class="pill emerald">⭐ 4.9分 (448评)</span>
+                <span class="pill">🌟 2026新开质感王</span>
+                <span class="pill crimson">仅剩1–2间</span>
+              </div>
+              <div class="hotel-rooms">
+                <div><strong>高级双床</strong>(2×1.2m, 33㎡)：<strong>¥434</strong>(无早, 剩1间) / ¥488(1早)</div>
+                <div><strong>豪华双床</strong>(35㎡)：<strong>¥459</strong>(无早, 剩2间)</div>
+              </div>
+              <p class="hotel-notes">2026 年新开业，4.9 超高评分！房间 33㎡+ 配手冲咖啡与茶具、质感高于全季；唯一缺点是高铁新城晚间餐饮较少，主要靠外卖。</p>
+            </div>
+            <a class="hotel-btn" target="_blank" rel="noopener" href="https://hotels.ctrip.com/hotels/detail/?hotelId=133471996&checkIn=2027-01-01&checkOut=2027-01-02&crn=1&adult=2">去携程查看双床房 / 预订 →</a>
+          </div>
+
+          <div class="hotel-card" data-night="n2" data-price="603">
+            <div>
+              <div class="hotel-top">
+                <div class="hotel-name">上饶信州万豪万枫酒店(万达广场店)</div>
+                <div class="hotel-price-box">
+                  <div class="hotel-price">¥603<span style="font-size:12px;">起</span></div>
+                  <div class="hotel-price-sub">亲子2张床</div>
+                </div>
+              </div>
+              <div class="hotel-meta">
+                <span class="pill emerald">⭐ 4.7分 (494评)</span>
+                <span class="pill crimson">标准双床已售罄</span>
+              </div>
+              <div class="hotel-rooms">
+                <div><strong>亲子家庭房</strong>(1张特大床+1张单人床, 43㎡, 含3早)：<strong>¥603</strong> (仅剩1间)</div>
+              </div>
+              <p class="hotel-notes">⚠️ <strong>重要提醒</strong>：标准双床房已售罄！目前全店“两张床”仅剩 1 间亲子家庭房；2026 新开、万达旁宵夜极丰富、免费停车。</p>
+            </div>
+            <a class="hotel-btn" target="_blank" rel="noopener" href="https://hotels.ctrip.com/hotels/detail/?hotelId=134033549&checkIn=2027-01-01&checkOut=2027-01-02&crn=1&adult=2">去携程查看房态 / 预订 →</a>
+          </div>
+
+          <div class="hotel-card" data-night="n2" data-price="1938">
+            <div>
+              <div class="hotel-top">
+                <div class="hotel-name">葛仙村度假区月染仙居酒店（景区内）</div>
+                <div class="hotel-price-box">
+                  <div class="hotel-price">¥1,938</div>
+                  <div class="hotel-price-sub">含门票+2早</div>
+                </div>
+              </div>
+              <div class="hotel-meta">
+                <span class="pill emerald">⭐ 4.6分 (2389评)</span>
+                <span class="pill gold">景区核心区口碑第1</span>
+              </div>
+              <div class="hotel-rooms">
+                <div><strong>仙居景观双床</strong>(2×1.2m, 35–40㎡, 含2早+2张2日门票+单人往返索道+孔明灯)：<strong>¥1,938</strong></div>
+              </div>
+              <p class="hotel-notes">就在众妙阁/商铺街旁，景区内位置与体验综合第一！如果预算充足、不想晚上开 1 小时夜车回上饶，直接住这家最省心。</p>
+            </div>
+            <a class="hotel-btn" target="_blank" rel="noopener" href="https://hotels.ctrip.com/hotels/detail/?hotelId=67614605&checkIn=2027-01-01&checkOut=2027-01-02&crn=1&adult=2">去携程查看景区套票房 →</a>
+          </div>
+
+          <div class="hotel-card" data-night="n2" data-price="1718">
+            <div>
+              <div class="hotel-top">
+                <div class="hotel-name">葛仙村度假区枕山宿酒店（景区内）</div>
+                <div class="hotel-price-box">
+                  <div class="hotel-price">¥1,718<span style="font-size:12px;">起</span></div>
+                  <div class="hotel-price-sub">含门票+2早</div>
+                </div>
+              </div>
+              <div class="hotel-meta">
+                <span class="pill emerald">⭐ 4.5分 (3271评)</span>
+                <span class="pill gray">当前仅剩双床房</span>
+              </div>
+              <div class="hotel-rooms">
+                <div><strong>高级双床</strong>(2×1.35m, 含2早+2日门票+孔明灯)：<strong>¥1,718</strong></div>
+                <div><strong>豪华双床</strong>(35–40㎡, 同权益)：<strong>¥1,768</strong></div>
+              </div>
+              <p class="hotel-notes">早餐极佳、离上山索道近；但离星辰广场最远、内部像迷宫需转 2–3 部电梯，务必备注“高楼层、远离电梯、非钢架遮挡窗”。</p>
+            </div>
+            <a class="hotel-btn" target="_blank" rel="noopener" href="https://hotels.ctrip.com/hotels/detail/?hotelId=57707415&checkIn=2027-01-01&checkOut=2027-01-02&crn=1&adult=2">去携程查看景区套票房 →</a>
+          </div>
+
+          <div class="hotel-card" data-night="n2" data-price="2158">
+            <div>
+              <div class="hotel-top">
+                <div class="hotel-name">葛仙村洗心院度假别墅酒店（景区内）</div>
+                <div class="hotel-price-box">
+                  <div class="hotel-price">¥2,158</div>
+                  <div class="hotel-price-sub">含门票+2早</div>
+                </div>
+              </div>
+              <div class="hotel-meta">
+                <span class="pill emerald">⭐ 4.7分 (2173评)</span>
+                <span class="pill purple">全景区最高端</span>
+              </div>
+              <div class="hotel-rooms">
+                <div><strong>景观双床(68㎡) / 别墅拼房双床(40㎡)</strong>(含2早+2日门票+单人往返索道)：<strong>¥2,158</strong></div>
+              </div>
+              <p class="hotel-notes">清幽精致、服务全村最佳，预算不设限追求度假感的首选；68㎡ 双床房宽敞舒适。</p>
+            </div>
+            <a class="hotel-btn" target="_blank" rel="noopener" href="https://hotels.ctrip.com/hotels/detail/?hotelId=66132152&checkIn=2027-01-01&checkOut=2027-01-02&crn=1&adult=2">去携程查看景区套票房 →</a>
+          </div>
+
+        </div>
+      </div>
+
+      <!-- NIGHT 3 -->
+      <div class="hotel-night-block" data-night="n3">
+        <div class="hotel-group-title">📍 第 3 晚｜庐山山顶 · 牯岭镇（2027-01-02 入住 → 2027-01-03 退房）<span class="pill gold">元旦山顶普遍溢价，越早锁房越稳</span></div>
+        <div class="hotel-grid">
+
+          <div class="hotel-card recommended" data-night="n3" data-price="663">
+            <div>
+              <div class="hotel-top">
+                <div class="hotel-name">麗枫酒店(庐山风景名胜区牯岭街鑫缔店)</div>
+                <div class="hotel-price-box">
+                  <div class="hotel-price">¥663<span style="font-size:12px;">起</span></div>
+                  <div class="hotel-price-sub">双床房最低</div>
+                </div>
+              </div>
+              <div class="hotel-meta">
+                <span class="pill emerald">⭐ 4.7分 (2889评)</span>
+                <span class="pill gold">🌟 山顶最接近500档</span>
+                <span class="pill crimson">景观双床剩1间</span>
+              </div>
+              <div class="hotel-rooms">
+                <div><strong>高级双床</strong>(2×1.2m, 窗有遮挡, 无早)：<strong>¥663</strong></div>
+                <div><strong>高级景观双床</strong>(有窗, 无早)：<strong>¥726</strong> (剩1间) / <strong>豪华双床</strong>：¥796 (剩1间)</div>
+              </div>
+              <p class="hotel-notes">就在索道站、正街与乘车点旁，下楼交通极便利，是目前山顶有房口碑品牌里价格最友好的一家！（认准“鑫缔店”，别订成爬坡的“麓枫”）。</p>
+            </div>
+            <a class="hotel-btn" target="_blank" rel="noopener" href="https://hotels.ctrip.com/hotels/detail/?hotelId=100932073&checkIn=2027-01-02&checkOut=2027-01-03&crn=1&adult=2">去携程查看双床房 / 预订 →</a>
+          </div>
+
+          <div class="hotel-card recommended" data-night="n3" data-price="857">
+            <div>
+              <div class="hotel-top">
+                <div class="hotel-name">庐山牯岭饭店(牯岭街街心公园店)</div>
+                <div class="hotel-price-box">
+                  <div class="hotel-price">¥857<span style="font-size:12px;">起</span></div>
+                  <div class="hotel-price-sub">双床含2早</div>
+                </div>
+              </div>
+              <div class="hotel-meta">
+                <span class="pill emerald">⭐ 4.7分 (419评)</span>
+                <span class="pill">🌟 运管所对面·看日出神位</span>
+                <span class="pill crimson">栖云双床剩3间</span>
+              </div>
+              <div class="hotel-rooms">
+                <div><strong>栖云双床</strong>(3号楼, 2×1.2m, <strong>含2早</strong>)：<strong>¥857</strong> (剩3间)</div>
+                <div><strong>揽星亲子双床</strong>(主楼, 2×1.35m, 含2早)：¥1,011</div>
+              </div>
+              <p class="hotel-notes">街心公园/运管所正对面，<strong>1.3 清晨下楼就是日出专车乘车点</strong>！含 2 份好评早餐（2号楼实测地暖极暖，订3号楼建议电话确认暖气类型）。</p>
+            </div>
+            <a class="hotel-btn" target="_blank" rel="noopener" href="https://hotels.ctrip.com/hotels/detail/?hotelId=134249292&checkIn=2027-01-02&checkOut=2027-01-03&crn=1&adult=2">去携程查看双床房 / 预订 →</a>
+          </div>
+
+          <div class="hotel-card" data-night="n3" data-price="995">
+            <div>
+              <div class="hotel-top">
+                <div class="hotel-name">桔子庐山牯岭街索道上站台酒店</div>
+                <div class="hotel-price-box">
+                  <div class="hotel-price">¥995<span style="font-size:12px;">起</span></div>
+                  <div class="hotel-price-sub">双床房实价</div>
+                </div>
+              </div>
+              <div class="hotel-meta">
+                <span class="pill emerald">⭐ 4.8分 (233评)</span>
+                <span class="pill purple">原“喆啡酒店”翻牌升级</span>
+              </div>
+              <div class="hotel-rooms">
+                <div><strong>双床房</strong>(2×1.2m, 25㎡)：<strong>¥995</strong>(无早) / ¥1,039(1早)</div>
+                <div><strong>高级双床</strong>(含观光车接送)：<strong>¥1,161</strong></div>
+              </div>
+              <p class="hotel-notes">您收藏第 2 篇推荐的<strong>喆啡酒店已正式翻牌更名为这家桔子</strong>！离索道仅 200 米、<strong>实测有墙暖、房间大服务好</strong>，仅隔音一般。</p>
+            </div>
+            <a class="hotel-btn" target="_blank" rel="noopener" href="https://hotels.ctrip.com/hotels/detail/?hotelId=134555755&checkIn=2027-01-02&checkOut=2027-01-03&crn=1&adult=2">去携程查看双床房 / 预订 →</a>
+          </div>
+
+          <div class="hotel-card" data-night="n3" data-price="1126">
+            <div>
+              <div class="hotel-top">
+                <div class="hotel-name">全季酒店(庐山牯岭街如琴湖店)</div>
+                <div class="hotel-price-box">
+                  <div class="hotel-price">¥1,126<span style="font-size:12px;">起</span></div>
+                  <div class="hotel-price-sub">特价双床</div>
+                </div>
+              </div>
+              <div class="hotel-meta">
+                <span class="pill emerald">⭐ 4.7分 (583评)</span>
+                <span class="pill gold">2025新开 · 真地暖天花板</span>
+                <span class="pill crimson">特价房剩1间</span>
+              </div>
+              <div class="hotel-rooms">
+                <div><strong>特价双床</strong>(2×1.2m, 有遮挡)：<strong>¥1,126</strong> (剩1间)</div>
+                <div><strong>精选双床</strong>(有窗, 26–28㎡)：<strong>¥1,372</strong> (剩3间)</div>
+              </div>
+              <p class="hotel-notes">2025 年新开，小红书冬季口碑封神：<strong>真地暖极暖和 + 随时免费车接送到正街/索道 + 自家餐厅炒菜好吃</strong>，预算宽裕闭眼冲。</p>
+            </div>
+            <a class="hotel-btn" target="_blank" rel="noopener" href="https://hotels.ctrip.com/hotels/detail/?hotelId=130844450&checkIn=2027-01-02&checkOut=2027-01-03&crn=1&adult=2">去携程查看双床房 / 预订 →</a>
+          </div>
+
+          <div class="hotel-card soldout" data-night="n3" data-price="99999">
+            <div>
+              <div class="hotel-top">
+                <div class="hotel-name">海友酒店(庐山风景区牯岭街店)</div>
+                <div class="hotel-price-box">
+                  <div class="hotel-price soldout-text">❌ 已满房</div>
+                  <div class="hotel-price-sub">1.2 暂不可订</div>
+                </div>
+              </div>
+              <div class="hotel-meta">
+                <span class="pill gray">⭐ 4.7分 (71评)</span>
+                <span class="pill crimson">1.2 全房型售罄</span>
+              </div>
+              <div class="hotel-rooms">
+                <div>携程实时核验：2027-01-02 全部房型已订完（含双床房），建议改选上方麗枫或刷退订捡漏。</div>
+              </div>
+              <p class="hotel-notes">2026 年新开正街经济型，因位置太好元旦已早早被抢空。</p>
+            </div>
+            <a class="hotel-btn disabled" target="_blank" rel="noopener" href="https://hotels.ctrip.com/hotels/detail/?hotelId=135287424&checkIn=2027-01-02&checkOut=2027-01-03&crn=1&adult=2">查看携程页面（可刷退房捡漏）</a>
+          </div>
+
+        </div>
+      </div>
+
+      <!-- Collapsible Extra Hotel Intel: Jiulonghu Fireworks View -->
+      <details>
+        <summary>🏨 补充参考：九龙湖「房间直看烟花」酒店视野实测（施柏阁大观 / 铂尔曼 / 美居）</summary>
+        <div class="details-body">
+          <div class="table-wrap" style="box-shadow:none;">
+            <table>
+              <thead>
+                <tr>
+                  <th>酒店名称</th>
+                  <th>实测视野与角度</th>
+                  <th>小红书关键避坑提醒</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td><strong>南昌融创雅高铂尔曼酒店</strong></td>
+                  <td>位置最正，就在南岸游船码头正对面，无人机<strong>正面视角</strong>；下楼即地铁九龙湖南站</td>
+                  <td>多位住客吐槽<strong>硬件老化严重</strong>（老电视、空调弱、地毯旧），主要是买位置。</td>
+                </tr>
+                <tr>
+                  <td><strong>南昌融创施柏阁大观酒店</strong></td>
+                  <td>综合体验最佳，多位住客在<strong>全湖景阳台房</strong>实拍到九龙湖无人机秀</td>
+                  <td>小红书有节假日<strong>超售拒房</strong>真实投诉，建议华住会官方订并提前电话锁房。</td>
+                </tr>
+                <tr>
+                  <td><strong>南昌融创施柏阁酒店</strong></td>
+                  <td>官方宣传湖景阳台可看烟花无人机</td>
+                  <td>与“大观”价差不大，住客普遍建议同预算直接上施柏阁大观。</td>
+                </tr>
+                <tr>
+                  <td><strong>南昌融创雅高美居酒店</strong></td>
+                  <td>8–22层可见湖面，但<strong>无实拍烟花案例</strong></td>
+                  <td><strong>超级同名坑</strong>：小红书爆款“美居看烟花”是市区的<strong>滕王阁美居</strong>，不是九龙湖这家！</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </details>
+    </section>
+
+    <!-- SECTION 4: EXTRA NANCHANG & JIANGXI NYE VERIFICATION -->
+    <section id="nanchang-extra">
+      <div class="section-head">
+        <h2 class="section-title">🎆 南昌跨年活动 &amp; 江西零点烟花完整核查表</h2>
+        <span class="section-desc">收录前期全部调研结论，方便您随时对比或临时调整计划</span>
+      </div>
+
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th>活动 / 景区</th>
+              <th>2026.12.31 – 2027.1.1 核实安排</th>
+              <th>00:00 整点烟花？</th>
+              <th>最新变动 &amp; 避坑提醒</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><strong>九龙湖公园</strong><br>《三角洲行动》无人机烟花秀</td>
+              <td>12.31 19:00–23:35，免费免预约；<strong>20:00（4分30秒）</strong> &amp; <strong>23:00（10分30秒+近5000架无人机）</strong></td>
+              <td><span class="pill crimson">无（23:25结束）</span></td>
+              <td>16:00 起交通管制、严禁私飞；无人机<strong>正面朝南岸</strong>（铂尔曼北侧步道 C 位）。</td>
+            </tr>
+            <tr>
+              <td><strong>滕王阁 &amp; 赣江</strong><br>一江两岸灯光秀</td>
+              <td>灯光秀 18:00–22:30（跨年夜延时）；秋水广场/双子塔有零点倒数氛围</td>
+              <td><span class="pill crimson">无烟花</span></td>
+              <td>老官洲大型烟花仅<strong>大年初一和国庆</strong>放；1 号线秋水广场/滕王阁站晚间易限流越站。</td>
+            </tr>
+            <tr>
+              <td><strong>八一广场 · 武商 MALL</strong></td>
+              <td>12.31 19:30–次日 01:00「时光流彩」巨幕光影秀 + 飘雪泡泡雨 + 零点倒数</td>
+              <td><span class="pill gray">无真烟花</span></td>
+              <td>适合怕冷人群，紧邻地铁 1/2 号线八一广场站。</td>
+            </tr>
+            <tr>
+              <td><strong>1月1日 八一广场升旗</strong></td>
+              <td><strong>2027.1.1 7:00 暖场 → 7:15 护旗进场 → 7:20 升旗奏国歌</strong></td>
+              <td>—</td>
+              <td>1/2 号线首班车提前至 <strong>5:15</strong>；升旗前八一广场站 <strong>2/3 号口封闭，仅留 4 号口出站</strong>。</td>
+            </tr>
+            <tr>
+              <td><strong>南昌融创乐园</strong></td>
+              <td>12.31 延至 24:30（购票）：非遗打铁花 + <strong>免费孔明灯</strong> + 电音/大湖晚会</td>
+              <td><span class="pill gold">待致电确认</span></td>
+              <td>官方宣传“共赏烟花”但未标时刻，不确定是园内 0 点烟花还是蹭看九龙湖烟花。</td>
+            </tr>
+            <tr>
+              <td><strong>南昌万象城</strong></td>
+              <td>官方号 12.26 仍发中央花园活动，但多位博主置顶称网友反馈已取消</td>
+              <td><span class="pill crimson">存在取消风险</span></td>
+              <td>出发前务必二次核对万象城官方当日通告；备选王府井/大悦城/百盛（充气气球禁进地铁）。</td>
+            </tr>
+            <tr>
+              <td><strong>婺源 · 婺女洲</strong>（12.31）</td>
+              <td>19:00/21:20 打铁花（连理堂侧面拍倒影）+ 鱼灯火把 + <strong>00:00 抱玉塔双点烟花</strong></td>
+              <td><span class="pill emerald">有（仅12.31）</span></td>
+              <td>1.1–1.2 无大型跨年烟花；遇雨可能取消；水边苦等 4–5h 极冷，散场极难打车。</td>
+            </tr>
+            <tr>
+              <td><strong>上饶 · 葛仙村</strong>（12.31）</td>
+              <td>12.31 加场至三场：<strong>21:00 / 23:00 / 23:59–00:05</strong> 孔明灯+烟花</td>
+              <td><span class="pill emerald">有（三场）</span></td>
+              <td>跨年夜散场摆渡车停运、摸黑徒步 20–30min 堵到凌晨 2 点！<strong>您 1.1 错峰去完美避开了此大坑！</strong></td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <!-- SECTION 5: PITFALLS BLACKLIST -->
+    <section id="pitfalls">
+      <div class="section-head">
+        <h2 class="section-title">🚨 小红书真实避坑黑名单（直接绕开）</h2>
+        <span class="section-desc">汇总 2025 下半年 – 2026 年 12 月最新高频真实差评</span>
+      </div>
+
+      <div class="pitfall-grid">
+        <div class="pitfall-card">
+          <h3>❌ 南昌住宿避雷</h3>
+          <ul>
+            <li><strong>汉庭(南昌火车站地铁站店，丁公路南)</strong>：2026.08 发生两台电梯断电从 8 楼下坠事故且敷衍处理，坚决避雷！</li>
+            <li><strong>全季(南昌滕王阁万寿宫店，站前西路299号)</strong>：名字带滕王阁实际偏南昌站，2026.11 实测“隔音=没有”。</li>
+            <li><strong>滕王阁万寿宫漫心酒店</strong>：客房全在 6 楼及以下、临街吵、冬天双空调暖气极弱、无智能马桶、看不到滕王阁。</li>
+            <li><strong>万寿宫花间阁泊时酒店</strong>：临蛤蟆街极吵、共用设施且有差评争议。</li>
+            <li><strong>亚朵(滕王阁店) / 武商亚朵S</strong>：前者被吐槽客满私改双床房；后者电梯少、600 元城景房正对屋顶外机。</li>
+            <li><strong>红谷滩万象城桔子水晶 / 丁公路南老汉庭 &amp; 老如家</strong>：分别有卫生虫患+远地铁、施工设施坏、空调故障投诉。</li>
+          </ul>
+        </div>
+
+        <div class="pitfall-card">
+          <h3>❌ 葛仙村 &amp; 上饶避雷</h3>
+          <ul>
+            <li><strong>葛仙村·暗香园 / 仙村客驿</strong>：虽叫景区内但位置在最外围大门口，进园需等车或走 15–20 分钟，且实测隔音差、设施老旧。</li>
+            <li><strong>葛仙村·天镜台</strong>：在葛仙山山顶，17:00 后索道停上山，晚上看完烟花回不去！</li>
+            <li><strong>丽枫酒店(上饶高铁站店，2022年开)</strong>：维护滑坡、地毯脏、等电梯极慢（注意区分 2025 新开的万达广场店）。</li>
+            <li><strong>上饶富力万达嘉华 / 高铁站速8 / 老汉庭</strong>：分别有停电推诿、反水异味、潮湿发霉空调异味吐槽。</li>
+            <li><strong>索道口私人红绸摊位</strong>：打着免费写祈福绸旗号诱导捐钱，直接路过。</li>
+          </ul>
+        </div>
+
+        <div class="pitfall-card">
+          <h3>❌ 庐山冬季游玩 &amp; 住宿避雷</h3>
+          <ul>
+            <li><strong>12 点后下山索道排长队</strong>：元旦午后下山索道常排 2–3 小时，<strong>12:30 直接从小天池坐北门大巴下山去九江站</strong>最稳。</li>
+            <li><strong>山上无地暖老房 &amp; 偏远爬坡店</strong>：务必电话确认有“地暖/墙暖”和免费接送；避开爬坡 1.2km 的锦江之星香山路店、临运管所吵的白玉兰临街房。</li>
+            <li><strong>餐饮踩雷</strong>：小红书吐槽“金四季”不好吃；选<strong>庐味地道庐山菜</strong>或<strong>全季餐厅</strong>，并备 2 桶泡面。</li>
+            <li><strong>交通与装备坑</strong>：常规观光车 7:30 首班绝对赶不上日出；山上滴滴打不到车需用<strong>【庐景通】</strong>；山上简易冰爪易掉，务必提前网购金属冰爪；锦绣谷猴子抢塑料袋。</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 6: INTERACTIVE CHECKLIST -->
+    <section id="checklist">
+      <div class="section-head">
+        <h2 class="section-title">✅ 行前行动清单 &amp; 冬季打包检查（可勾选自动保存）</h2>
+        <span class="section-desc">勾选进度自动保存在本机浏览器，出发前手机打开逐项打勾</span>
+      </div>
+
+      <div class="check-card">
+        <div class="progress-wrap">
+          <div class="progress-bar"><div class="progress-fill" id="progressFill"></div></div>
+          <div class="progress-text" id="progressText">0 / 14 已完成</div>
+        </div>
+        <div class="check-grid" id="checklistGrid">
+          <label class="check-item"><input type="checkbox" data-id="c1" /><span><strong>锁第1晚南昌双床房</strong>（首选锦怡西广场 ¥338 / 全季武商 ¥552 / 美豪丽致 ¥482）</span></label>
+          <label class="check-item"><input type="checkbox" data-id="c2" /><span><strong>锁第2晚双床房</strong>（上饶智选假日 ¥306 / 桔子水晶 ¥434，或景区内月染仙居 ¥1,938）</span></label>
+          <label class="check-item"><input type="checkbox" data-id="c3" /><span><strong>锁第3晚庐山山顶双床房</strong>（麗枫鑫缔 ¥663 / 牯岭饭店 ¥857 / 桔子索道 ¥995，<strong>电话确认暖气</strong>）</span></label>
+          <label class="check-item"><input type="checkbox" data-id="c4" /><span><strong>预订上饶高铁站租车</strong>（卡准 1.1 10:45 取 — 1.2 09:45 还，带驾驶证原件）</span></label>
+          <label class="check-item"><input type="checkbox" data-id="c5" /><span><strong>提前线上购葛仙村 1.1 门票/套票</strong>（核对是否已含在景区酒店套餐内，防限流）</span></label>
+          <label class="check-item"><input type="checkbox" data-id="c6" /><span><strong>提前网购金属防滑冰爪（2副）</strong>（小天池+含鄱口台阶结冰救命神器，别买山上易掉款）</span></label>
+          <label class="check-item"><input type="checkbox" data-id="c7" /><span><strong>暖宝宝（多带！）</strong>（贴身上、大腿，<strong>一定给手机背面贴一片防低温关机</strong>）</span></label>
+          <label class="check-item"><input type="checkbox" data-id="c8" /><span><strong>防寒穿戴全套</strong>：防风厚羽绒服 + 防水防滑鞋 + 帽子 + 耳罩 + 手套 + 围巾 + 轻便雨具</span></label>
+          <label class="check-item"><input type="checkbox" data-id="c9" /><span><strong>带 1 支油性笔</strong>（葛仙村写电子孔明灯愿望用，现场笔常没水）</span></label>
+          <label class="check-item"><input type="checkbox" data-id="c10" /><span><strong>充电宝 + 2桶泡面/自热零食</strong>（庐山含鄱口低温掉电极快，冷夜回房吃口热的救命）</span></label>
+          <label class="check-item"><input type="checkbox" data-id="c11" /><span><strong>12.30 查「南昌地铁」官微</strong>，确认 12.31 跨年夜 2 号线延时运营时刻表</span></label>
+          <label class="check-item"><input type="checkbox" data-id="c12" /><span><strong>提前关注小程序</strong>：微信搜「<strong>庐山一机游</strong>」（约门票&amp;日出车）与「<strong>庐景通</strong>」（山上叫车）</span></label>
+          <label class="check-item"><input type="checkbox" data-id="c13" /><span><strong>设 1.2 15:55 闹钟</strong>：16:00 准点抢 1.3 清晨含鄱口/仰天坪观日出专车票</span></label>
+          <label class="check-item"><input type="checkbox" data-id="c14" /><span><strong>设 1.3 05:30 闹钟 &amp; 12:30 撤离闹钟</strong>：确保 14:15 前稳抵九江站赶 15:20 高铁</span></label>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer>
+    整理时间：2026年12月27日 · 数据核验来源：小红书实拍/收藏专辑、携程实时酒店查询（1间2人双床房）及官方文旅公告<br/>
+    祝您和朋友 2026–2027 江西跨年玩得尽兴、追到绝美日出与雾凇！🎆❄️
+  </footer>
+
+  <script>
+    // Day tabs switcher
+    const dayBtns = document.querySelectorAll('#dayTabs .tab-btn');
+    const dayCards = document.querySelectorAll('.day-card');
+    dayBtns.forEach(btn => {
+      btn.addEventListener('click', () => {
+        dayBtns.forEach(b => b.classList.remove('active'));
+        btn.classList.add('active');
+        const target = btn.dataset.day;
+        dayCards.forEach(card => {
+          card.classList.toggle('hidden', target !== 'all' && card.dataset.day !== target);
+        });
+      });
+    });
+
+    // Hotel night + budget filter
+    const hotelBtns = document.querySelectorAll('#hotelTabs .tab-btn');
+    const budgetCheck = document.getElementById('budgetFilter');
+    const nightBlocks = document.querySelectorAll('.hotel-night-block');
+    const hotelCards = document.querySelectorAll('.hotel-card');
+    let activeNight = 'all';
+
+    function applyHotelFilters() {
+      const budgetOnly = budgetCheck.checked;
+      nightBlocks.forEach(block => {
+        const matchNight = activeNight === 'all' || block.dataset.night === activeNight;
+        block.style.display = matchNight ? 'block' : 'none';
+      });
+      hotelCards.forEach(card => {
+        const price = Number(card.dataset.price || 99999);
+        const hideByBudget = budgetOnly && price > 600;
+        card.classList.toggle('hidden', hideByBudget);
+      });
+    }
+
+    hotelBtns.forEach(btn => {
+      btn.addEventListener('click', () => {
+        hotelBtns.forEach(b => b.classList.remove('active'));
+        btn.classList.add('active');
+        activeNight = btn.dataset.night;
+        applyHotelFilters();
+      });
+    });
+    budgetCheck.addEventListener('change', applyHotelFilters);
+
+    // Checklist persistence in localStorage
+    const STORAGE_KEY = 'jx_nye_2027_checklist_v1';
+    const checkboxes = document.querySelectorAll('#checklistGrid input[type="checkbox"]');
+    const progressFill = document.getElementById('progressFill');
+    const progressText = document.getElementById('progressText');
+
+    function loadChecklist() {
+      let saved = {};
+      try { saved = JSON.parse(localStorage.getItem(STORAGE_KEY) || '{}'); } catch (e) {}
+      checkboxes.forEach(cb => {
+        if (saved[cb.dataset.id]) cb.checked = true;
+        cb.closest('.check-item').classList.toggle('done', cb.checked);
+      });
+      updateProgress();
+    }
+
+    function updateProgress() {
+      const total = checkboxes.length;
+      let done = 0;
+      const state = {};
+      checkboxes.forEach(cb => {
+        if (cb.checked) done++;
+        state[cb.dataset.id] = cb.checked;
+        cb.closest('.check-item').classList.toggle('done', cb.checked);
+      });
+      progressFill.style.width = Math.round((done / total) * 100) + '%';
+      progressText.textContent = `${done} / ${total} 已完成`;
+      try { localStorage.setItem(STORAGE_KEY, JSON.stringify(state)); } catch (e) {}
+    }
+
+    checkboxes.forEach(cb => cb.addEventListener('change', updateProgress));
+    loadChecklist();
+
+    // Sticky nav active state on scroll
+    const navLinks = document.querySelectorAll('.nav-link');
+    const sections = document.querySelectorAll('main section[id]');
+    window.addEventListener('scroll', () => {
+      let current = sections[0].id;
+      sections.forEach(sec => {
+        if (window.scrollY >= sec.offsetTop - 95) current = sec.id;
+      });
+      navLinks.forEach(link => {
+        link.classList.toggle('active', link.getAttribute('href') === '#' + current);
+      });
+    }, { passive: true });
+  </script>
+</body>
+</html>

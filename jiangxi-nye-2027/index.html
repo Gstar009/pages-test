@@ -4,6 +4,7 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>2026–2027 江西跨年 4天3晚完全攻略｜南昌·葛仙村·庐山</title>
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/leaflet@1.9.4/dist/leaflet.min.css" />
   <style>
     :root {
       --bg: #f6f8fb;
@@ -660,10 +661,143 @@
       background: var(--surface);
     }
 
+    /* Amap Interactive Route Widget */
+    .amap-box {
+      margin: 0 0 20px;
+      border: 1px solid #bfdbfe;
+      border-radius: 14px;
+      overflow: hidden;
+      background: #f8fafc;
+      box-shadow: 0 4px 16px rgba(29, 78, 216, 0.06);
+    }
+    .amap-bar {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: 8px;
+      padding: 10px 14px;
+      background: linear-gradient(90deg, #0f172a, #1e3a8a);
+      color: #fff;
+      font-size: 13px;
+    }
+    .amap-bar-title {
+      font-weight: 800;
+      display: flex;
+      align-items: center;
+      gap: 6px;
+    }
+    .amap-bar-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px;
+    }
+    .amap-mini-btn {
+      border: 1px solid rgba(255,255,255,0.28);
+      background: rgba(255,255,255,0.12);
+      color: #fff;
+      font-size: 12px;
+      font-weight: 700;
+      padding: 4px 10px;
+      border-radius: 999px;
+      cursor: pointer;
+      text-decoration: none !important;
+      transition: background 0.15s ease;
+    }
+    .amap-mini-btn:hover { background: rgba(255,255,255,0.25); }
+    .amap-canvas {
+      width: 100%;
+      height: 300px;
+      background: #e2e8f0;
+      z-index: 1;
+    }
+    .amap-pin {
+      width: 26px;
+      height: 26px;
+      border-radius: 50% 50% 50% 0;
+      transform: rotate(-45deg);
+      background: #1677ff;
+      border: 2px solid #fff;
+      box-shadow: 0 3px 8px rgba(15, 23, 42, 0.35);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+    .amap-pin span {
+      transform: rotate(45deg);
+      color: #fff;
+      font-size: 12px;
+      font-weight: 800;
+      line-height: 1;
+    }
+    .amap-pin.opt { background: #7c3aed; }
+    .amap-legs {
+      padding: 12px 14px;
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(min(290px, 100%), 1fr));
+      gap: 8px;
+      background: #fff;
+      border-top: 1px solid var(--border);
+    }
+    .amap-leg {
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 9px 11px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 8px;
+      cursor: pointer;
+      transition: all 0.15s ease;
+      background: #f8fafc;
+    }
+    .amap-leg:hover, .amap-leg.active {
+      border-color: #1677ff;
+      background: #eff6ff;
+    }
+    .amap-leg-info {
+      min-width: 0;
+    }
+    .amap-leg-route {
+      font-size: 13px;
+      font-weight: 700;
+      color: var(--ink);
+      line-height: 1.35;
+    }
+    .amap-leg-meta {
+      font-size: 12px;
+      color: var(--ink-light);
+      margin-top: 2px;
+    }
+    .amap-nav-btn {
+      flex-shrink: 0;
+      display: inline-flex;
+      align-items: center;
+      gap: 4px;
+      padding: 6px 10px;
+      border-radius: 8px;
+      background: #1677ff;
+      color: #fff !important;
+      font-size: 12px;
+      font-weight: 700;
+      text-decoration: none !important;
+      white-space: nowrap;
+      box-shadow: 0 2px 6px rgba(22, 119, 255, 0.28);
+    }
+    .amap-nav-btn:hover { background: #0958d9; }
+    .amap-note {
+      padding: 7px 14px 10px;
+      font-size: 12px;
+      color: var(--ink-light);
+      background: #fff;
+      border-top: 1px dashed var(--border);
+    }
+
     @media (max-width: 640px) {
       .hero { padding: 28px 16px 26px; }
       .day-card { padding: 16px 15px; }
       .hotel-grid { grid-template-columns: 1fr; }
+      .amap-canvas { height: 245px; }
     }
   </style>
 </head>
@@ -957,6 +1091,7 @@
             <span class="pill emerald">17:30亮灯·0元机位</span>
           </div>
         </div>
+        <div class="amap-box" id="amap-box-d1"></div>
         <div class="timeline">
           <div class="t-item">
             <div class="t-dot"></div>
@@ -1024,6 +1159,7 @@
             <span class="pill gold">15:30 进葛仙村</span>
           </div>
         </div>
+        <div class="amap-box" id="amap-box-d2"></div>
         <div class="timeline">
           <div class="t-item">
             <div class="t-dot"></div>
@@ -1092,6 +1228,7 @@
             <span class="pill emerald">住庐山云居(有地暖)</span>
           </div>
         </div>
+        <div class="amap-box" id="amap-box-d3"></div>
         <div class="timeline">
           <div class="t-item">
             <div class="t-dot"></div>
@@ -1161,6 +1298,7 @@
             <span class="pill">T1365 15:23九江发</span>
           </div>
         </div>
+        <div class="amap-box" id="amap-box-d4"></div>
         <div class="timeline">
           <div class="t-item">
             <div class="t-dot gold"></div>
@@ -1449,8 +1587,227 @@
     祝您和朋友 2026–2027 江西跨年玩得尽兴、吃得过瘾、追到绝美日出与雾凇！🎆❄️
   </footer>
 
+  <script src="https://cdn.jsdelivr.net/npm/leaflet@1.9.4/dist/leaflet.min.js"></script>
   <script>
-    // Day tabs switcher
+    // ============== 高德地图每日可视化路线引擎 ==============
+    function buildAmapNavUrl(fromPt, toPt, mode) {
+      const f = `${fromPt.lon},${fromPt.lat},${encodeURIComponent(fromPt.name)}`;
+      const t = `${toPt.lon},${toPt.lat},${encodeURIComponent(toPt.name)}`;
+      return `https://uri.amap.com/navigation?from=${f}&to=${t}&mode=${mode || 'car'}&callnative=1`;
+    }
+    function buildAmapMarkerUrl(pt) {
+      return `https://uri.amap.com/marker?position=${pt.lon},${pt.lat}&name=${encodeURIComponent(pt.name)}&coordinate=gaode&callnative=1`;
+    }
+
+    const DAY_MAPS_DATA = {
+      d1: {
+        title: '高德地图 · Day 1 南昌老城逛吃 & 滕王阁夜游路线',
+        summary: '打车 15min + 老城全步行 3km（可选 2号线去九龙湖）',
+        points: [
+          { num: '1', name: '南昌站', lat: 28.6631, lon: 115.9332, time: '11:41 抵达' },
+          { num: '2', name: '沐时江景民宿(华远帝景天下)', lat: 28.6852, lon: 115.8825, time: '12:00 放行李' },
+          { num: '3', name: '大士院美食街(江鹰包行西口)', lat: 28.6891, lon: 115.8799, time: '13:00 扫街吃喝' },
+          { num: '4', name: '滕王阁北园(0元夜景机位)', lat: 28.6826, lon: 115.8812, time: '16:30 占蓝调位·17:30亮灯' },
+          { num: '5', name: '万寿宫历史文化街区', lat: 28.6784, lon: 115.8811, time: '19:30 跨年奇妙夜' },
+          { num: '6', name: '九龙湖公园南岸(可选烟花)', lat: 28.5926, lon: 115.7989, time: '可选 20:00 第一场', optional: true }
+        ],
+        legs: [
+          { from: 0, to: 1, mode: 'car', label: '🚕 打车约 15 分钟 · 6.2 km' },
+          { from: 1, to: 2, mode: 'walk', label: '🚶 步行约 8 分钟 · 550 m' },
+          { from: 2, to: 3, mode: 'walk', label: '🚶 步行约 10 分钟 · 780 m' },
+          { from: 3, to: 4, mode: 'walk', label: '🚶 步行约 10 分钟 · 750 m' },
+          { from: 4, to: 1, mode: 'walk', label: '🚶 步行约 13 分钟回民宿 · 950 m' },
+          { from: 1, to: 5, mode: 'bus', label: '🚇 [可选] 2号线约 48 分钟去九龙湖', optional: true }
+        ]
+      },
+      d2: {
+        title: '高德地图 · Day 2 上饶市区 3h 逛吃 → 15:30 葛仙村自驾环线',
+        summary: '自驾约 156 km · 单程高速 75 分钟 · 24h 租车完美闭环',
+        points: [
+          { num: '1', name: '上饶站(10:50提车)', lat: 28.4945, lon: 118.0033, time: '10:33 抵达 / 10:50 提车' },
+          { num: '2', name: '桔子酒店(上饶万达广场店)', lat: 28.4628, lon: 117.9592, time: '11:10 停免费地库放行李' },
+          { num: '3', name: '信江书院/三江公园/水南街', lat: 28.4398, lon: 117.9688, time: '11:15–12:25 免费轻逛+小吃' },
+          { num: '4', name: '陈红土菜馆(凤凰中大道999号)', lat: 28.4648, lon: 117.9555, time: '12:35–14:00 菜籽油现炒午饭' },
+          { num: '5', name: '葛仙村度假区游客中心', lat: 28.1342, lon: 117.6845, time: '15:30–21:30 夜游+21:00烟花' }
+        ],
+        legs: [
+          { from: 0, to: 1, mode: 'car', label: '🚗 自驾约 16 分钟 · 7.5 km' },
+          { from: 1, to: 2, mode: 'car', label: '🚗 自驾约 12 分钟 · 4.2 km' },
+          { from: 2, to: 3, mode: 'car', label: '🚗 自驾约 12 分钟 · 4.5 km' },
+          { from: 3, to: 4, mode: 'car', label: '🚗 高速约 1 小时 15 分 · 70 km（费约¥17）' },
+          { from: 4, to: 1, mode: 'car', label: '🚗 返程约 1 小时 15 分回桔子 · 70 km' }
+        ]
+      },
+      d3: {
+        title: '高德地图 · Day 3 庐山站 → 交通索道 → 西线精华 + 小天池日落',
+        summary: '打车 18min + 单程索道 10min + 西线观光车/步行',
+        points: [
+          { num: '1', name: '庐山站', lat: 29.5986, lon: 115.8764, time: '12:35 T2047 抵达' },
+          { num: '2', name: '庐山交通索道下站', lat: 29.5200, lon: 115.9439, time: '13:00 买门票¥160+单程上行¥75' },
+          { num: '3', name: '庐山云居酒店(牯岭街心公园)', lat: 29.5665, lon: 115.9735, time: '13:35 放行李+街心公园免费姜茶' },
+          { num: '4', name: '如琴湖 / 花径', lat: 29.5625, lon: 115.9681, time: '14:00 趁早拍雪景大片' },
+          { num: '5', name: '锦绣谷', lat: 29.5583, lon: 115.9653, time: '14:40 悬崖冰挂(避猴)' },
+          { num: '6', name: '电站大坝', lat: 29.5465, lon: 115.9605, time: '15:40 碧水雪林机位' },
+          { num: '7', name: '小天池(日落雾凇)', lat: 29.5889, lon: 115.9944, time: '16:20–17:30 日落·步行30分回镇' }
+        ],
+        legs: [
+          { from: 0, to: 1, mode: 'car', label: '🚕 打车约 18 分钟 · 11 km（¥30–40）' },
+          { from: 1, to: 2, mode: 'bus', label: '🚡 交通索道 10 分钟 + 老板接车 5 分钟' },
+          { from: 2, to: 3, mode: 'walk', label: '🚌 观光车约 8 分钟 / 步行 15 分钟' },
+          { from: 3, to: 4, mode: 'walk', label: '🚶 栈道漫步约 15 分钟' },
+          { from: 4, to: 5, mode: 'bus', label: '🚌 西线衔接电站大坝约 25 分钟' },
+          { from: 5, to: 6, mode: 'bus', label: '🚌 观光车约 20 分钟赴小天池日落' },
+          { from: 6, to: 2, mode: 'walk', label: '🚶 日落后步行约 30 分钟回云居（避排车）' }
+        ]
+      },
+      d4: {
+        title: '高德地图 · Day 4 含鄱口日出 → 东线全精华 → 北门下山直奔九江站',
+        summary: '日出专车 + 东线观光车 + 北门大巴 50min + 打车 25min 抵九江站',
+        points: [
+          { num: '1', name: '庐山云居酒店/运管所总站', lat: 29.5665, lon: 115.9735, time: '06:00 乘日出专车' },
+          { num: '2', name: '含鄱口观景台', lat: 29.5556, lon: 116.0042, time: '06:25–07:30 看日出+雾凇' },
+          { num: '3', name: '芦林湖(往博物馆无人路)', lat: 29.5708, lon: 115.9875, time: '08:20 静谧湖景' },
+          { num: '4', name: '美庐别墅', lat: 29.5672, lon: 115.9789, time: '08:55 民国人文地标' },
+          { num: '5', name: '五老峰(一→三峰)', lat: 29.5500, lon: 116.0150, time: '09:30–11:20 跳过二峰折返' },
+          { num: '6', name: '小天池(北门大巴乘车点)', lat: 29.5889, lon: 115.9944, time: '12:30 乘北门大巴 ¥10' },
+          { num: '7', name: '庐山北门换乘中心', lat: 29.6042, lon: 115.9472, time: '13:25 抵北门转打车' },
+          { num: '8', name: '九江站(15:23 T1365)', lat: 29.7039, lon: 116.0069, time: '14:05 稳妥进站返程' }
+        ],
+        legs: [
+          { from: 0, to: 1, mode: 'bus', label: '🚌 日出专车约 20 分钟（06:00发车 ¥35）' },
+          { from: 0, to: 2, mode: 'bus', label: '🚌 观光车约 10 分钟抵芦林湖' },
+          { from: 2, to: 3, mode: 'bus', label: '🚌 观光车约 6 分钟顺游美庐' },
+          { from: 3, to: 4, mode: 'bus', label: '🚌 观光车约 15 分钟 + 爬一→三峰 1.5h' },
+          { from: 5, to: 6, mode: 'bus', label: '🚌 北门盘山大巴约 50 分钟（¥10）' },
+          { from: 6, to: 7, mode: 'car', label: '🚕 打车约 25 分钟直达九江站 · 13 km（¥30–40）' }
+        ]
+      }
+    };
+
+    const mapInstances = {};
+
+    function renderDayMap(dayKey) {
+      const cfg = DAY_MAPS_DATA[dayKey];
+      const box = document.getElementById(`amap-box-${dayKey}`);
+      if (!cfg || !box) return;
+
+      const firstMain = cfg.points[0];
+      const coreEnd = cfg.points.filter(p => !p.optional).slice(-1)[0];
+      const quickFullUrl = buildAmapNavUrl(firstMain, coreEnd, dayKey === 'd2' ? 'car' : 'bus');
+
+      box.innerHTML = `
+        <div class="amap-bar">
+          <div class="amap-bar-title">🗺️ ${cfg.title}</div>
+          <div class="amap-bar-actions">
+            <button type="button" class="amap-mini-btn" data-reset="${dayKey}">🔄 路线全览</button>
+            <a class="amap-mini-btn" target="_blank" rel="noopener" href="${quickFullUrl}">🧭 高德 App 全程</a>
+          </div>
+        </div>
+        <div class="amap-canvas" id="amap-canvas-${dayKey}"></div>
+        <div class="amap-legs" id="amap-legs-${dayKey}"></div>
+        <div class="amap-note">📌 <strong>${cfg.summary}</strong> ｜点击任意分段可在地图高亮聚焦，点右侧蓝色按钮自动跳转<strong>高德地图 App</strong> 导航（微信内点右上角“在浏览器打开”即可直接唤起 App）。</div>
+      `;
+
+      const legsWrap = document.getElementById(`amap-legs-${dayKey}`);
+      const legLayers = [];
+      let map = null;
+      let allBounds = null;
+
+      if (typeof L !== 'undefined') {
+        map = L.map(`amap-canvas-${dayKey}`, {
+          scrollWheelZoom: false,
+          attributionControl: false
+        });
+        L.tileLayer('https://webrd0{s}.is.autonavi.com/appmaptile?lang=zh_cn&size=1&scale=1&style=8&x={x}&y={y}&z={z}', {
+          subdomains: ['1', '2', '3', '4'],
+          maxZoom: 18,
+          minZoom: 8
+        }).addTo(map);
+
+        const mainCoords = cfg.points.filter(p => !p.optional).map(p => [p.lat, p.lon]);
+        L.polyline(mainCoords, {
+          color: '#1677ff',
+          weight: 4,
+          opacity: 0.78,
+          dashArray: '8, 6'
+        }).addTo(map);
+
+        const latLngsForBounds = [];
+        cfg.points.forEach(pt => {
+          latLngsForBounds.push([pt.lat, pt.lon]);
+          const icon = L.divIcon({
+            className: '',
+            html: `<div class="amap-pin ${pt.optional ? 'opt' : ''}"><span>${pt.num}</span></div>`,
+            iconSize: [26, 26],
+            iconAnchor: [13, 26],
+            popupAnchor: [0, -24]
+          });
+          const markerUrl = buildAmapMarkerUrl(pt);
+          L.marker([pt.lat, pt.lon], { icon })
+            .addTo(map)
+            .bindPopup(
+              `<div style="min-width:160px;line-height:1.5;">
+                <div style="font-weight:800;font-size:13.5px;color:#0f172a;">${pt.num}. ${pt.name}</div>
+                <div style="font-size:12px;color:#475569;margin:3px 0 7px;">⏰ ${pt.time}</div>
+                <a target="_blank" rel="noopener" href="${markerUrl}" style="display:inline-block;padding:4px 10px;border-radius:6px;background:#1677ff;color:#fff;font-size:12px;font-weight:700;text-decoration:none;">🧭 高德 App 定位/导航 →</a>
+              </div>`
+            );
+        });
+
+        allBounds = L.latLngBounds(latLngsForBounds).pad(0.18);
+        map.fitBounds(allBounds);
+        mapInstances[dayKey] = { map, allBounds };
+      } else {
+        document.getElementById(`amap-canvas-${dayKey}`).innerHTML =
+          '<div style="height:100%;display:flex;align-items:center;justify-content:center;color:#475569;font-size:13px;padding:16px;text-align:center;">地图瓦片加载中或离线，您仍可直接点击下方分段按钮一键跳转高德地图 App 导航。</div>';
+      }
+
+      let activeHighlight = null;
+      cfg.legs.forEach((leg, idx) => {
+        const fromPt = cfg.points[leg.from];
+        const toPt = cfg.points[leg.to];
+        const navUrl = buildAmapNavUrl(fromPt, toPt, leg.mode);
+        const legEl = document.createElement('div');
+        legEl.className = 'amap-leg';
+        legEl.innerHTML = `
+          <div class="amap-leg-info">
+            <div class="amap-leg-route">${fromPt.num}→${toPt.num} ${fromPt.name.split('(')[0]} → ${toPt.name.split('(')[0]}</div>
+            <div class="amap-leg-meta">${leg.label}</div>
+          </div>
+          <a class="amap-nav-btn" target="_blank" rel="noopener" href="${navUrl}" onclick="event.stopPropagation();">🧭 高德导航</a>
+        `;
+        legEl.addEventListener('click', () => {
+          legsWrap.querySelectorAll('.amap-leg').forEach(el => el.classList.remove('active'));
+          legEl.classList.add('active');
+          if (map) {
+            if (activeHighlight) map.removeLayer(activeHighlight);
+            activeHighlight = L.polyline([[fromPt.lat, fromPt.lon], [toPt.lat, toPt.lon]], {
+              color: leg.optional ? '#7c3aed' : '#dc2626',
+              weight: 6,
+              opacity: 0.95
+            }).addTo(map);
+            map.fitBounds(L.latLngBounds([[fromPt.lat, fromPt.lon], [toPt.lat, toPt.lon]]).pad(0.35));
+          }
+        });
+        legsWrap.appendChild(legEl);
+        legLayers.push(legEl);
+      });
+
+      const resetBtn = box.querySelector(`[data-reset="${dayKey}"]`);
+      if (resetBtn) {
+        resetBtn.addEventListener('click', () => {
+          legsWrap.querySelectorAll('.amap-leg').forEach(el => el.classList.remove('active'));
+          if (map && allBounds) {
+            if (activeHighlight) { map.removeLayer(activeHighlight); activeHighlight = null; }
+            map.fitBounds(allBounds);
+          }
+        });
+      }
+    }
+
+    ['d1', 'd2', 'd3', 'd4'].forEach(renderDayMap);
+
+    // Day tabs switcher (with Leaflet map resize refresh)
     const dayBtns = document.querySelectorAll('#dayTabs .tab-btn');
     const dayCards = document.querySelectorAll('.day-card');
     dayBtns.forEach(btn => {
@@ -1461,6 +1818,15 @@
         dayCards.forEach(card => {
           card.classList.toggle('hidden', target !== 'all' && card.dataset.day !== target);
         });
+        setTimeout(() => {
+          Object.keys(mapInstances).forEach(k => {
+            if (target === 'all' || target === k) {
+              const inst = mapInstances[k];
+              inst.map.invalidateSize();
+              inst.map.fitBounds(inst.allBounds);
+            }
+          });
+        }, 120);
       });
     });
 
